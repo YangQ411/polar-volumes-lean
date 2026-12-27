@@ -1,0 +1,8 @@
+* text=auto eol=lf
+# Preserve every byte of the accepted sources.
+formalization/** -text -eol
+*.lean -text -eol
+formalization/Excision/LICENSE -text -eol
+docs/declarations.md -text -eol
+scripts/audit.py -text -eol
+manuscript/scripts/** -text -eol

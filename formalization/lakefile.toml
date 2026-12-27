@@ -1,0 +1,270 @@
+name = "SharpDegrees"
+version = "0.1.0"
+defaultTargets = ["SharpDegrees", "Strengthening"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[require]]
+name = "TauCeti"
+git = "https://github.com/TauCetiProject/TauCeti"
+rev = "d91980bdc255e6e50506be147ad9bcb88eb9fcc0"
+
+[[require]]
+name = "LeanPOLY"
+git = "https://github.com/bjbraams/lean-POLY"
+rev = "ee86ee8a5ef656c99cbf2ad1663ff06b8be8a5cd"
+
+[[lean_lib]]
+name = "Angular"
+
+[[lean_lib]]
+name = "Attach"
+
+[[lean_lib]]
+name = "Axes"
+
+[[lean_lib]]
+name = "BCone"
+
+[[lean_lib]]
+name = "BMoment"
+
+[[lean_lib]]
+name = "BNormal"
+
+[[lean_lib]]
+name = "BOrbit"
+
+[[lean_lib]]
+name = "BPeriod"
+
+[[lean_lib]]
+name = "BRigid"
+
+[[lean_lib]]
+name = "Chains"
+
+[[lean_lib]]
+name = "Consumer"
+globs = ["Consumer.+"]
+
+[[lean_lib]]
+name = "Corner"
+
+[[lean_lib]]
+name = "Disk"
+
+[[lean_lib]]
+name = "Equality"
+
+[[lean_lib]]
+name = "Excision"
+globs = ["Excision.+"]
+
+[[lean_lib]]
+name = "Exponent"
+
+[[lean_lib]]
+name = "Extremal"
+
+[[lean_lib]]
+name = "Factor"
+
+[[lean_lib]]
+name = "Fields"
+
+[[lean_lib]]
+name = "Forward"
+
+[[lean_lib]]
+name = "Frame"
+
+[[lean_lib]]
+name = "Fwd"
+globs = ["Fwd.+"]
+
+[[lean_lib]]
+name = "Geo"
+
+[[lean_lib]]
+name = "Glue"
+
+[[lean_lib]]
+name = "HOne"
+
+[[lean_lib]]
+name = "Historical"
+
+[[lean_lib]]
+name = "IntrinsicCone"
+
+[[lean_lib]]
+name = "Isotropy"
+
+[[lean_lib]]
+name = "Linear"
+
+[[lean_lib]]
+name = "LinkTopology"
+
+[[lean_lib]]
+name = "LocalCone"
+
+[[lean_lib]]
+name = "LocalLink"
+
+[[lean_lib]]
+name = "Loops"
+
+[[lean_lib]]
+name = "MakeFrame"
+
+[[lean_lib]]
+name = "Maps"
+
+[[lean_lib]]
+name = "Moment"
+
+[[lean_lib]]
+name = "Orbit"
+
+[[lean_lib]]
+name = "OrbitCone"
+
+[[lean_lib]]
+name = "OrbitDual"
+
+[[lean_lib]]
+name = "OrbitIntegral"
+
+[[lean_lib]]
+name = "OrbitTube"
+
+[[lean_lib]]
+name = "OrbitWeights"
+
+[[lean_lib]]
+name = "Pilot"
+globs = ["Pilot.+"]
+
+[[lean_lib]]
+name = "Planes"
+
+[[lean_lib]]
+name = "Point"
+
+[[lean_lib]]
+name = "QAttach"
+
+[[lean_lib]]
+name = "QChart"
+
+[[lean_lib]]
+name = "QLevel"
+
+[[lean_lib]]
+name = "QParallel"
+
+[[lean_lib]]
+name = "QRadial"
+
+[[lean_lib]]
+name = "QTorus"
+
+[[lean_lib]]
+name = "R4"
+
+[[lean_lib]]
+name = "Rect"
+
+[[lean_lib]]
+name = "Results"
+
+[[lean_lib]]
+name = "Rigidity"
+
+[[lean_lib]]
+name = "RoundTwo"
+
+[[lean_lib]]
+name = "RoundTwoPlus"
+globs = ["RoundTwoPlus.+"]
+
+[[lean_lib]]
+name = "Sharp"
+globs = ["Sharp.+"]
+
+[[lean_lib]]
+name = "SharpDegrees"
+
+[[lean_lib]]
+name = "Simple"
+
+[[lean_lib]]
+name = "Square"
+
+[[lean_lib]]
+name = "Straight"
+
+[[lean_lib]]
+name = "StraightAxes"
+
+[[lean_lib]]
+name = "Toric"
+
+[[lean_lib]]
+name = "Translate"
+
+[[lean_lib]]
+name = "Tube"
+
+[[lean_lib]]
+name = "TubeCone"
+
+[[lean_lib]]
+name = "TubeIFT"
+
+[[lean_lib]]
+name = "TubeLink"
+
+[[lean_lib]]
+name = "Union"
+
+[[lean_lib]]
+name = "Volume"
+
+[[lean_lib]]
+name = "Wach"
+globs = ["Wach.+"]
+
+[[lean_lib]]
+name = "Weights"
+
+[[lean_lib]]
+name = "WeightsCharacters"
+
+[[lean_lib]]
+name = "WeightsLattice"
+
+[[lean_lib]]
+name = "WeightsOrbit"
+
+[[lean_lib]]
+name = "WeightsPeriod"
+
+[[lean_lib]]
+name = "WeightsSplit"
+
+[[lean_lib]]
+name = "WeightsSystem"
+
+[[lean_lib]]
+name = "Applications"
+globs = ["Applications.+"]
+
+[[lean_lib]]
+name = "Strengthening"
+globs = ["Strengthening.+"]
