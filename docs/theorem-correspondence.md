@@ -2,7 +2,7 @@
 
 [Proof directory](../README.md#proof-directory) · [Coverage](formalization-scope.md) · [Proof architecture](proof-architecture.md) · [Declaration index](declarations.md) · [Verification](reproducibility.md)
 
-Find a printed number, subject or LaTeX label in the [28 December 2026 edition](edition.md). Open a statement for the assumptions and the correspondence, then a qualified name for a source line. To find the same line in an editor, search for the last part of the name within the indicated file.
+Find a printed number, subject or LaTeX label in the [paper](edition.md). Open a statement for the assumptions and the correspondence, then a qualified name for a source line. To find the same line in an editor, search for the last part of the name within the indicated file.
 
 ## Find a statement
 
@@ -50,7 +50,7 @@ The four principal theorems have **collective** coverage. Each uses several form
 | [Theorem 13.2](#paper-theorem-13-2) | Fiber and global maxima | 47 | Collective |
 | [Corollary 13.3](#paper-corollary-13-3) | Toric scaling | 48 | Full |
 | [Lemma A.1](#paper-lemma-a-1) | Two tests for a power basis | 52 | Conventional |
-| [Lemma C.1](#paper-lemma-c-1) | Data image and alternating kernel | 59 | Collective |
+| [Lemma C.1](#paper-lemma-c-1) | Data image and alternating kernel | 60 | Collective |
 | [Theorem C.2](#paper-theorem-c-2) | Quadrilateral likelihood | 61 | Collective |
 | [Theorem C.3](#paper-theorem-c-3) | Comparison of exponent families | 62 | Full |
 | [Lemma D.1](#paper-lemma-d-1) | The negative subspace | 66 | Full |
@@ -579,7 +579,7 @@ The general determinant and modular criterion is proved in the appendix. The ari
 
 ### Lemma C.1 · Data image and alternating kernel
 
-**Collective** · p. 59 · `lem:wach-data`
+**Collective** · p. 60 · `lem:wach-data`
 
 The image description, kernel equality and pair recurrence yield the rank and parity distinction.
 

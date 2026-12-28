@@ -4,9 +4,9 @@
 
 ## Which paper does this code accompany?
 
-Yang Qu, *Sharp algebraic degrees of minimum polar areas and toric Sasaki–Einstein volumes*, manuscript dated **28 December 2026**, 69 pages. Page references, theorem numbers and LaTeX labels in this repository refer to that edition.
+Yang Qu, *Sharp algebraic degrees of minimum polar areas and toric Sasaki–Einstein volumes*, manuscript, 69 pages. Page references, theorem numbers and LaTeX labels in this repository refer to that edition.
 
-**Polar Volumes Lean** contains the formal proofs and arithmetic programs. Reference [36] in the manuscript identifies revision `7f791dec67b7` of these sources. The [statement guide](theorem-correspondence.md) gives the pages in the edition above. Use statement numbers and LaTeX labels to compare editions.
+**Polar Volumes Lean** contains the formal proofs and arithmetic programs. Reference [36] in the manuscript cites [version 1.0.0 on Zenodo](https://doi.org/10.5281/zenodo.25730492). The [statement guide](theorem-correspondence.md) gives the pages in the edition above. Use statement numbers and LaTeX labels to compare editions.
 
 **Polar Volumes Companion, version 1.0** identifies the earlier combined paper and code. The version `SharpDegrees 0.1.0` in the Lake configuration identifies the Lean library. Neither number denotes a release of Polar Volumes Lean.
 
@@ -21,16 +21,17 @@ Cite the paper for mathematical results. For a calculation or formal proof inspe
   author = {Qu, Yang},
   title  = {Sharp algebraic degrees of minimum polar areas and toric {Sasaki--Einstein} volumes},
   year   = {2026},
-  note   = {Manuscript dated 28 December 2026}
+  note   = {Unpublished manuscript}
 }
 
 @misc{QuPolarVolumesLean,
   author = {Qu, Yang},
   title  = {{Polar Volumes Lean}},
   year   = {2026},
-  url    = {https://github.com/YangQ411/polar-volumes-lean},
-  note   = {Research software, revision 7f791dec67b7}
+  howpublished = {Version 1.0.0. Zenodo},
+  doi    = {10.5281/zenodo.25730492},
+  url    = {https://doi.org/10.5281/zenodo.25730492}
 }
 ```
 
-The software example identifies the sources cited in the paper. If you use another revision, give its identifier and year.
+The software example identifies the sources cited in the paper. For another release, use its own version and DOI. For an unreleased revision, give its commit and year.

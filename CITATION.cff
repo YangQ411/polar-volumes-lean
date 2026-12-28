@@ -2,9 +2,12 @@ cff-version: 1.2.0
 type: software
 title: Polar Volumes Lean
 version: "1.0.0"
+doi: "10.5281/zenodo.25730492"
+date-released: "2026-12-28"
+commit: "7c28edd00282c941fedcebc98cd35e81709c929d"
 repository-code: "https://github.com/YangQ411/polar-volumes-lean"
 message: >-
-  Please cite Polar Volumes Lean with the version and Git revision used.
+  Please use this citation for version 1.0.0 of Polar Volumes Lean.
   Cite the related manuscript separately for the mathematical results.
 authors:
   - family-names: Qu
@@ -31,4 +34,4 @@ references:
         given-names: Yang
     title: Sharp algebraic degrees of minimum polar areas and toric Sasaki–Einstein volumes
     year: 2026
-    notes: Manuscript dated 28 December 2026.
+    notes: Unpublished manuscript.

@@ -1,5 +1,7 @@
 # Polar Volumes Lean
 
+[![DOI 10.5281/zenodo.25730491](https://zenodo.org/badge/DOI/10.5281/zenodo.25730491.svg)](https://doi.org/10.5281/zenodo.25730491)
+
 Lean 4 proofs and exact arithmetic for minimum polar areas and toric Sasaki–Einstein volumes.
 
 [Paper and edition](docs/edition.md) · [Results](#main-results) · [Proof directory](#proof-directory) · [Quick start](#quick-start) · [Documentation](#documentation) · [Citation](#citation)
@@ -134,9 +136,13 @@ The formal upper bound uses a facet inequality. The exact count $k+3$ and genera
 
 ## Citation
 
-For the mathematics, cite Yang Qu’s *Sharp algebraic degrees of minimum polar areas and toric Sasaki–Einstein volumes*. See the [28 December 2026 edition and BibTeX](docs/edition.md).
+For the mathematics, cite Yang Qu’s *Sharp algebraic degrees of minimum polar areas and toric Sasaki–Einstein volumes*. See the [paper and BibTeX entries](docs/edition.md).
 
-For the proofs and computations, cite Yang Qu, [*Polar Volumes Lean*](CITATION.cff), with the software version and exact Git revision used. The [change history](CHANGELOG.md) describes version 1.0.0.
+For the formalization and computations, cite the software version you used.
+
+Yang Qu. *Polar Volumes Lean*. Version 1.0.0. Zenodo, 2026. [https://doi.org/10.5281/zenodo.25730492](https://doi.org/10.5281/zenodo.25730492)
+
+[Citation metadata](CITATION.cff) · [Release](https://github.com/YangQ411/polar-volumes-lean/releases/tag/v1.0.0) · [Change history](CHANGELOG.md)
 
 ## Licensing
 
