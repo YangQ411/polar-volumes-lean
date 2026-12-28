@@ -1,13 +1,28 @@
 cff-version: 1.2.0
 type: software
 title: Polar Volumes Lean
+version: "1.0.0"
 repository-code: "https://github.com/YangQ411/polar-volumes-lean"
 message: >-
-  Cite the software with the exact revision used. Cite the related
-  manuscript separately for mathematical results.
+  Please cite Polar Volumes Lean with the version and Git revision used.
+  Cite the related manuscript separately for the mathematical results.
 authors:
   - family-names: Qu
     given-names: Yang
+abstract: >-
+  Lean 4 proofs and exact arithmetic for sharp bounds on the algebraic
+  degrees of minimum polar areas and normalized toric Sasaki–Einstein
+  volumes. A guide classifies 42 manuscript statements by Lean coverage
+  and identifies where additional arguments are needed.
+  Two Python programs check explicit examples.
+keywords:
+  - Lean 4
+  - formalized mathematics
+  - convex geometry
+  - toric geometry
+  - Santaló point
+  - Sasaki–Einstein manifolds
+  - algebraic degree
 references:
   - type: unpublished
     authors:

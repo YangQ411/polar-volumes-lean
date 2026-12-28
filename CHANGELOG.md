@@ -1,12 +1,11 @@
 # Change history
 
-## Separate software distribution
+## 1.0.0
 
-- Align the statement guide and citation examples with the 69-page manuscript dated 28 December 2026.
+First independent distribution of Polar Volumes Lean.
 
-- Link the principal results to their proof components and illustrate two rank-three pentagons at fixed second Betti number with a direct route to their arithmetic checks.
-- Separate selective and clean builds and document the independent Ubuntu reproduction with reused external dependencies.
-- Preserve the two Lean libraries for the polygon and toric degree bounds, character weights, rank restrictions and determinant optimization, including the pinned environment.
-- Keep the two exact arithmetic programs at their printed paths and the typed declaration audit beside the library.
-- Provide a searchable guide to 42 paper statements alongside the index of 191 declarations. All four principal results retain collective coverage.
-- Separate the [paper reference](docs/edition.md) from the software and document reproduction, proof dependencies and the limits of existing build evidence.
+- The Lean 4 libraries cover sharp degree bounds and their joint attainment, critical algebras, Reeb rank, character weights and determinant optimization.
+- The [statement guide](docs/theorem-correspondence.md) classifies 42 statements in the [28 December 2026 manuscript](docs/edition.md) by Lean coverage. Theorems A–D have collective coverage. The [scope guide](docs/formalization-scope.md) identifies additional geometric and topological arguments.
+- The [declaration index](docs/declarations.md) lists 191 theorems for the type and axiom audit.
+- Two exact arithmetic programs check examples including the pentagons of normalized volume degrees 8 and 11.
+- The [reproduction guide](docs/reproducibility.md) separates selected targets from a clean build and records Lean 4.36.0 and eleven pinned Lake dependencies.

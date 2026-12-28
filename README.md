@@ -134,8 +134,10 @@ The formal upper bound uses a facet inequality. The exact count $k+3$ and genera
 
 ## Citation
 
-Cite Yang Qu’s *Sharp algebraic degrees of minimum polar areas and toric Sasaki–Einstein volumes* for the mathematics. See the [28 December 2026 edition and BibTeX](docs/edition.md).
+For the mathematics, cite Yang Qu’s *Sharp algebraic degrees of minimum polar areas and toric Sasaki–Einstein volumes*. See the [28 December 2026 edition and BibTeX](docs/edition.md).
 
-Cite [Polar Volumes Lean](CITATION.cff) separately with the exact revision.
+For the proofs and computations, cite Yang Qu, [*Polar Volumes Lean*](CITATION.cff), with the software version and exact Git revision used. The [change history](CHANGELOG.md) describes version 1.0.0.
 
-[Change history](CHANGELOG.md) · [Attribution and component licenses](NOTICES.md). No additional project-wide license is granted.
+## Licensing
+
+See [Licensing and attribution](NOTICES.md) for the component licenses and their scope.
