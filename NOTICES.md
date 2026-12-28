@@ -1,6 +1,6 @@
 # Licensing and attribution
 
-The Apache-2.0 licenses below cover the indicated components. No project-wide license is granted for the remaining materials.
+The [Apache License, Version 2.0](LICENSE) applies to the original Lean sources, scripts, configuration, workflow, documentation and illustrations in this distribution. The included components below retain their own licenses and credits. Academic citation is appreciated and is voluntary.
 
 ## Included materials
 

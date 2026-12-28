@@ -15,6 +15,7 @@ abstract: >-
   volumes. A guide classifies 42 manuscript statements by Lean coverage
   and identifies where additional arguments are needed.
   Two Python programs check explicit examples.
+license: Apache-2.0
 keywords:
   - Lean 4
   - formalized mathematics

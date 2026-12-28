@@ -140,4 +140,4 @@ For the proofs and computations, cite Yang Qu, [*Polar Volumes Lean*](CITATION.c
 
 ## Licensing
 
-See [Licensing and attribution](NOTICES.md) for the component licenses and their scope.
+Polar Volumes Lean is distributed under the [Apache License, Version 2.0](LICENSE). See [Licensing and attribution](NOTICES.md) for component notices, dependencies and manuscript rights.
