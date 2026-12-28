@@ -1,23 +1,21 @@
 # From the paper to Lean
 
-The [edition guide](edition.md) identifies the manuscript dated 27 December 2026 and Polar Volumes Companion, version 1.0. Page numbers refer to that PDF. Every entry gives the LaTeX label, proof scope and a route to the source. The first link usually gives the best place to start. A source can contain more than one namespace, so search for the final component of the displayed name.
+[Proof directory](../README.md#proof-directory) · [Coverage](formalization-scope.md) · [Proof architecture](proof-architecture.md) · [Declaration index](declarations.md) · [Verification](reproducibility.md)
 
-[Coverage definitions](formalization-scope.md) · [Proof architecture](proof-architecture.md) · [Theorem index](declarations.md) · [Build and inspection](../formalization/README.md)
-
-**Reading example.** For Theorem B, start with the all-presentations bound. Next inspect the equality theorem at the same presentation. Only then pass to evaluation at the minimum. The certificate theorem takes rational data and does not use a choice of minimizing point.
+Find a printed number, subject or LaTeX label in the [27 December 2026 edition](edition.md). Open a statement for the assumptions and the correspondence, then a qualified name for a source line. To find the same line in an editor, search for the last part of the name within the indicated file.
 
 ## Find a statement
 
-Search by number, subject or LaTeX key. Each row leads to the relevant hypotheses, proof steps and source lines. **Collective** means the printed argument draws on several declarations. For example, in A the upper bound on the point field and the witness for sharpness are separate steps. In C the rank restriction adds another argument to the degree bound. A declaration link identifies a component of a proof. Read the [scope definitions](formalization-scope.md) before using a result in a different setting.
+The four principal theorems have **collective** coverage. Each uses several formal results with the identifications given below. The classification applies to the entire printed statement. See [what each classification means](formalization-scope.md).
 
-[Theorem A](#paper-theorem-a) · [Theorem B](#paper-theorem-b) · [Theorem C](#paper-theorem-c) · [Theorem D](#paper-theorem-d) · [Examples and checks](#examples)
+[Theorem A](#paper-theorem-a) · [Theorem B](#paper-theorem-b) · [Theorem C](#paper-theorem-c) · [Theorem D](#paper-theorem-d) · [Cubic optimization](#paper-theorem-13-2) · [Examples](#examples) · [Build choices](#build-choices)
 
 | Statement | Subject | Page | Coverage |
 | --- | --- | ---: | --- |
-| [Theorem A](#paper-theorem-a) | Joint sharpness for polar area and point | 5 | Collective |
-| [Theorem B](#paper-theorem-b) | Length and extremal equality | 6 | Collective |
-| [Theorem C](#paper-theorem-c) | Normalized volume and Reeb coordinate field | 5 | Collective |
-| [Theorem D](#paper-theorem-d) | Weights and indecomposable characters | 7 | Collective |
+| [Theorem A](#paper-theorem-a) | Sharp polar degrees | 5 | Collective |
+| [Theorem B](#paper-theorem-b) | Length and equality | 6 | Collective |
+| [Theorem C](#paper-theorem-c) | Sharp degrees and Reeb rank | 5 | Collective |
+| [Theorem D](#paper-theorem-d) | Characters on extremal links | 7 | Collective |
 | [Proposition 3.1](#paper-proposition-3-1) | Strict chambers and reconstruction | 11 | Collective |
 | [Lemma 3.2](#paper-lemma-3-2) | Interior minimizer and stationarity | 12 | Collective |
 | [Lemma 3.3](#paper-lemma-3-3) | Homogeneous numerator and apex | 13 | Collective |
@@ -57,55 +55,79 @@ Search by number, subject or LaTeX key. Each row leads to the relevant hypothese
 | [Theorem C.3](#paper-theorem-c-3) | Comparison of exponent families | 62 | Full |
 | [Lemma D.1](#paper-lemma-d-1) | The negative subspace | 67 | Full |
 
+## Build choices
+
+All source links can be read without Lean. To compile, choose a [selected component](reproducibility.md#selected) or a [clean complete build](reproducibility.md#complete) before starting. After [setup](reproducibility.md#setup), run the indicated command in `formalization/`. A suggested selection includes the modules defining the named declarations in that entry. It can also include many dependencies. Some combinations are inferred from imports and have no separate timing.
+
+For six entries, the standard thirteen targets together miss a module needed for the full list of names. Those entries recommend the default build of both libraries. A successful build still leaves the interpretation and any conventional steps to the reader.
+
 ## Principal results
 
 <a name="paper-theorem-a"></a>
 
-### Theorem A · Joint sharpness for polar area and point
+### Theorem A · Sharp polar degrees
 
 **Collective** · p. 5 · `thm:A`
 
-Start with a finite rational generating set and count its extreme points. The scalar bound and minimum evaluation give the field inclusions and degree chain. A single anchored witness transfers both degrees to all four nested classes. For n = 3, the anchored triangle has minimum polar area 27/2 and both degrees one.
+Let P be a rational convex polygon with interior and n ≥ 3 extreme vertices. Its minimum polar area is positive and its unique minimizer is the Santaló point. The minimum generates a subfield of the joint coordinate field of that point. The point field degree over ℚ is at most the length of the localized critical algebra, which is at most B(n) = 2n² − 11n + 16.
+
+**Attainment.** One lattice polygon with primitive edges and successive vertices (0,1), (0,0), (1,0) realizes both maxima across all four classes in §1.1. At every maximum of the scalar degree the two fields coincide. For n = 3 the anchor triangle has minimum 27/2 and both degrees one.
 
 [`RoundTwo.Bound.R8d_BOUND`](../formalization/RoundTwo/Bound.lean#L21) · [`RoundFour.polygon_bound`](../formalization/R4/Main.lean#L11) · [`RoundFour.polygon_point_bound`](../formalization/Point/Field.lean#L85) · [`RoundFour.point_maximum`](../formalization/Point/Maximum.lean#L46) · [`Sharp.attainment`](../formalization/Sharp/Maximum.lean#L65) · [`Sharp.unitMaximum`](../formalization/Sharp/Maximum.lean#L80) · [`Sharp.primitiveMaximum`](../formalization/Sharp/Maximum.lean#L87) · [`Sharp.anchors`](../formalization/Sharp/Domain.lean#L31) · [`RoundFour.Simultaneous`](../formalization/Point/Maximum.lean#L14)
 
+[Selected build](reproducibility.md#selected) · `lake build +Point.Maximum:olean`
+
 <a name="paper-theorem-b"></a>
 
-### Theorem B · Length and extremal equality
+### Theorem B · Length and equality
 
 **Collective** · p. 6 · `thm:B`
 
-For each ordered cycle, rational interior origin and matching presentation, the localized algebra is taken without reduction, so any nilpotents contribute to length. Evaluation recovers the translated point field. The equality theorem compares the scalar generator with the characteristic polynomial. Recovery proves existence and soundness of finite rational data once the presentation is fixed. See 5.5 for the search procedure.
+Fix the cyclic order, rational interior origin and presentation of §1.3. The entire localized critical algebra has length at most B(n), counting multiplicities. Evaluation at the translated minimizer has image the point field and sends the distinguished value to the minimum.
+
+**Equality.** The minimum has degree B(n) exactly when the algebra is a field of length B(n) generated by the value. Equivalently, the characteristic polynomial of multiplication by the value is irreducible over ℚ and has degree B(n). A finite rational certificate recovers this polynomial without choosing the minimizer. See [Proposition 5.5](#paper-proposition-5-5) for the scope of the search procedure.
 
 [`RoundFour.polygon_bound`](../formalization/R4/Main.lean#L11) · [`RoundFour.polygon_equality`](../formalization/Equality/Main.lean#L23) · [`RoundFour.certificate_recovery`](../formalization/Equality/Certificate.lean#L138) · [`RoundFour.polygon_point_bound`](../formalization/Point/Field.lean#L85) · [`RoundTwo.CData`](../formalization/RoundTwo/CData.lean#L10) · [`RoundFour.Certificate`](../formalization/Equality/Certificate.lean#L24)
 
+[Selected build](reproducibility.md#selected) · `lake build +Point.Maximum:olean +Equality.Certificate:olean`
+
+For the certificate alone, build `Equality.Certificate` and [inspect its type and axioms](reproducibility.md#audit).
+
 <a name="paper-theorem-c"></a>
 
-### Theorem C · Normalized volume and Reeb coordinate field
+### Theorem C · Sharp degrees and Reeb rank
 
 **Collective** · p. 5 · `thm:C`
 
-The competitor equivalence joins the intrinsic extremum to a coordinate field independent of integral basis. Inclusion and the upper bound force embedded field equality at every volume-degree maximum. The sphere realizes the k = 0 case. The formal argument uses the facet inequality. The printed proof substitutes n = k + 3 from the conventional topology step of Proposition 9.1.
+Consider the compact simply connected toric Sasaki–Einstein five-manifolds of §1.2 with Ric = 4g, an effective structure-preserving three-torus containing the Reeb flow and second Betti number k ≥ 0. The field generated by v = Vol/π³ lies in the Reeb coordinate field, which is independent of the integral torus basis. The maximum degrees over ℚ are both D(k) = 2k² + k + 1 and occur together. A maximum of the degree of v forces equality of the two fields.
+
+The formal upper bound uses a facet inequality. The printed proof uses the exact count k + 3 from the topology argument in [Proposition 9.1](#paper-proposition-9-1). For the realizing family and the limits of the general realization statement, see [Proposition 9.5](#paper-proposition-9-5).
 
 [`Extremal.extremality`](../formalization/Extremal/Results.lean#L28) · [`Toric.reeb_maximum`](../formalization/Toric/Reeb.lean#L144) · [`Toric.Competitor`](../formalization/Toric/Reeb.lean#L18) · [`Toric.reebField`](../formalization/Toric/Frame.lean#L12) · [`Fwd.Round.round`](../formalization/Fwd/RoundReal.lean#L121)
 
-For the additional rank statements combine the genuine orbit and rational-frame comparisons with the low-rank and maximum results. For k ≥ 1 the gap is positive, so either maximum forces full rank. Only a scalar maximum forces equality of the two embedded fields by this argument.
+**Rank.** Rank one gives degree one for both fields, and k = 0 forces rank one. The sphere realizes that case. For k ≥ 1, rank at most two bounds both degrees by 2k + 1. Either maximum then forces rank three, where both maxima still occur together. Compare the orbit and rational-frame identifications with the low-rank estimate and the separate full-rank conclusion.
 
 [`Strengthening.I2_orbit`](../formalization/Strengthening/Rank.lean#L25) · [`Strengthening.I2_frame`](../formalization/Strengthening/Rank.lean#L34) · [`Strengthening.I2_low`](../formalization/Strengthening/Rank.lean#L71) · [`Strengthening.I2_max`](../formalization/Strengthening/Rank.lean#L100)
 
+[Complete build](reproducibility.md#complete) · `lake build`. The thirteen-target selection omits `Fwd.RoundReal`. For the rank argument alone, use `lake build +Strengthening.Rank:olean`.
+
 <a name="paper-theorem-d"></a>
 
-### Theorem D · Weights and indecomposable characters
+### Theorem D · Characters on extremal links
 
 **Collective** · p. 7 · `thm:D`
 
-Regular includes the boundary. Positivity excludes zero. The weight theorem gives a generator on each cone and the maximum over pairs. At rank three weights distinguish the entire character lattice. The stronger simultaneous conclusion uses the height threshold before specialization, the triangle comparison and recovery of all the primitive normals on the constructed measured level. The selected weights are distinct and individually generate the field. For any positive integers k and h and any positive volume cap, one link with second Betti number k meets the cap and carries at least h such weights. The older many-atoms result alone has no volume cap.
+On every cone in Theorem C, a regular character with nonzero exponent has positive weight in the Reeb field. Regular exponents include the boundary. Some weight generates this field on each cone. The maximum weight degree over all such pairs for fixed k is D(k). At rank three the weight map is injective on the entire character lattice.
+
+**One link under a volume cap.** Given integers k, h ≥ 1 and any ε > 0, one rank-three link with second Betti number k and 0 < v < ε carries at least h indecomposable regular characters with pairwise distinct weights. Each weight generates both the Reeb field and ℚ(v), of degree D(k). The link can depend on the requested count and cap. The argument uses the height threshold before specialization, the triangle comparison and recovery of the primitive normals on the same measured level. The earlier `many_atoms` result alone has no cap.
 
 [`Strengthening.I2_weights`](../formalization/Strengthening/Rank.lean#L44) · [`Strengthening.I3_triangle`](../formalization/Strengthening/SmallTriangle.lean#L69) · [`Strengthening.I3_height`](../formalization/Strengthening/SmallTriangle.lean#L122) · [`Strengthening.I3_lattice`](../formalization/Strengthening/SmallLink.lean#L34) · [`Strengthening.I3`](../formalization/Strengthening/SmallLink.lean#L97)
 
 [`Toric.reeb_maximum`](../formalization/Toric/Reeb.lean#L144) · [`Toric.weight_maximum`](../formalization/Toric/Weights.lean#L48) · [`Toric.many_atoms`](../formalization/Toric/Many.lean#L41) · [`Toric.regular`](../formalization/Toric/Character.lean#L10) · [`Toric.atom`](../formalization/Toric/Atoms.lean#L16) · [`Toric.direction_field`](../formalization/Toric/Many.lean#L20)
 
 [Back to the index](#find-a-statement)
+
+[Complete build](reproducibility.md#complete) · `lake build`. The thirteen-target selection omits `Toric.Weights`. For the capped construction, use `lake build +Strengthening.SmallLink:olean`.
 
 ## Chambers and minimization
 
@@ -119,6 +141,8 @@ Read the two directions separately. The active supports, signs and slack at a co
 
 [`RoundTwo.DChamber.realize`](../formalization/RoundTwo/DChamber.lean#L68) · [`RoundTwo.DChamber.exposed_side`](../formalization/RoundTwo/DChamber.lean#L22) · [`RoundTwo.Lines.endpoints`](../formalization/RoundTwo/Lines.lean#L16) · [`RoundTwo.Lines.adjacent`](../formalization/RoundTwo/Lines.lean#L27) · [`RoundTwo.Lines.general`](../formalization/RoundTwo/Lines.lean#L64) · [`Sharp.dual_identity`](../formalization/Sharp/Chamber.lean#L23) · [`RoundTwoPlus.rationalVertices`](../formalization/RoundTwoPlus/Realization.lean#L29)
 
+[Selected build](reproducibility.md#selected) · `lake build +Sharp.Maximum:olean`
+
 <a name="paper-lemma-3-2"></a>
 
 ### Lemma 3.2 · Interior minimizer and stationarity
@@ -129,6 +153,8 @@ The directional second derivative is a positive sum, giving strict convexity on 
 
 [`PolarVolumes.Incidence.incidenceModel`](../formalization/Results/Model.lean#L140) · [`RoundTwo.Minimum.minimum`](../formalization/RoundTwo/Minimum.lean#L76)
 
+[Selected build](reproducibility.md#selected) · `lake build +Equality.Certificate:olean`
+
 <a name="paper-lemma-3-3"></a>
 
 ### Lemma 3.3 · Homogeneous numerator and apex
@@ -138,6 +164,8 @@ The directional second derivative is a positive sum, giving strict convexity on 
 Combine homogeneity, independence of the auxiliary apex and restriction to a support. The line coefficient includes the factor one half.
 
 [`RoundTwo.Cyclic.cyclic_hom`](../formalization/RoundTwo/Cyclic.lean#L110) · [`RoundTwo.Cyclic.homogeneous_Nh`](../formalization/RoundTwo/CyclicDegree.lean#L149) · [`RoundTwo.Cyclic.apex_independent`](../formalization/RoundTwo/CyclicRestriction.lean#L45) · [`RoundTwo.Cyclic.restriction_dvd`](../formalization/RoundTwo/CyclicRestriction.lean#L62)
+
+[Selected build](reproducibility.md#selected) · `lake build +Equality.Certificate:olean`
 
 <a name="paper-proposition-3-4"></a>
 
@@ -151,6 +179,8 @@ The finite rational hull may have redundant generators. Use the actual interior 
 
 [Back to the index](#find-a-statement)
 
+[Selected build](reproducibility.md#selected) · `lake build +Strengthening.Line:olean`
+
 ## Uniform length
 
 <a name="paper-theorem-4-1"></a>
@@ -163,6 +193,8 @@ The full localization has the universal upper bound. Nonzero unital evaluation a
 
 [`RoundFour.polygon_bound`](../formalization/R4/Main.lean#L11) · [`RoundFour.polygon_point_bound`](../formalization/Point/Field.lean#L85)
 
+[Selected build](reproducibility.md#selected) · `lake build +Point.Maximum:olean`
+
 <a name="paper-lemma-4-2"></a>
 
 ### Lemma 4.2 · Local ideals at crossings
@@ -173,6 +205,8 @@ The two ideal certificates and leading terms are formal. The packaged length lem
 
 [`RoundTwo.DNode.linear_cert`](../formalization/RoundTwo/DNodeMatrix.lean#L49) · [`RoundTwo.DNode.quadratic_cert`](../formalization/RoundTwo/DNodeMatrix.lean#L63) · [`RoundTwo.Nodes.adjacent_initial`](../formalization/RoundTwo/NodesInitial.lean#L49) · [`RoundTwo.Nodes.nonadjacent_initial`](../formalization/RoundTwo/NodesInitial.lean#L63) · [`RoundTwo.DNode.local_length`](../formalization/RoundTwo/DNodeLocal.lean#L80)
 
+[Complete build](reproducibility.md#complete) · `lake build`. The thirteen-target selection omits `RoundTwo.NodesInitial`.
+
 <a name="paper-lemma-4-3"></a>
 
 ### Lemma 4.3 · Common factors of the derivatives
@@ -182,6 +216,8 @@ The two ideal certificates and leading terms are formal. The packaged length lem
 The numerator order bound and the reduced pair control the factor at infinity. The inequality in the abstract reduced data alone would be insufficient.
 
 [`RoundTwo.Common.N_order`](../formalization/RoundTwo/CommonEuler.lean#L35) · [`RoundTwo.Common.reduce_pair`](../formalization/RoundTwo/Common.lean#L32) · [`RoundTwo.Common.R8b_COMMON`](../formalization/RoundTwo/Common.lean#L52)
+
+[Selected build](reproducibility.md#selected) · `lake build +Equality.Certificate:olean`
 
 <a name="paper-lemma-4-4"></a>
 
@@ -195,6 +231,8 @@ The loss estimate supplies a surjection and a kernel budget. Squared denominator
 
 [Back to the index](#find-a-statement)
 
+[Selected build](reproducibility.md#selected) · `lake build +Equality.Certificate:olean`
+
 ## Evaluation and certificates
 
 <a name="paper-proposition-5-1"></a>
@@ -207,6 +245,8 @@ The restricted value image is the scalar field. Evaluation on the entire algebra
 
 [`RoundFour.polygon_point_bound`](../formalization/Point/Field.lean#L85) · [`RoundFour.value_image`](../formalization/Equality/Algebra.lean#L53) · [`RoundFour.jointField`](../formalization/Point/Field.lean#L15)
 
+[Selected build](reproducibility.md#selected) · `lake build +Point.Maximum:olean`
+
 <a name="paper-proposition-5-2"></a>
 
 ### Proposition 5.2 · Equivalent tests for equality
@@ -217,6 +257,8 @@ Both equivalences apply to the same multiplication polynomial for every admissib
 
 [`RoundFour.polygon_equality`](../formalization/Equality/Main.lean#L23)
 
+[Selected build](reproducibility.md#selected) · `lake build +Equality.Certificate:olean`
+
 <a name="paper-proposition-5-3"></a>
 
 ### Proposition 5.3 · Defects in scalar degree
@@ -226,6 +268,8 @@ Both equivalences apply to the same multiplication polynomial for every admissib
 Separate the kernel on the value subalgebra from that of the full evaluation. The two dimension identities give the printed decompositions.
 
 [`RoundFour.value_defects`](../formalization/Equality/Loss.lean#L12) · [`RoundFour.value_bounds`](../formalization/Equality/Algebra.lean#L70) · [`RoundFour.polygon_point_bound`](../formalization/Point/Field.lean#L85)
+
+[Selected build](reproducibility.md#selected) · `lake build +Point.Maximum:olean`
 
 **Example 5.4** · p. 21 · `ex:square-length`. The square and the reduced length-four fiber with repeated value −19 are conventional calculations. The formal [quadrilateral witness](../formalization/RoundTwo/Quadrilateral.lean) proves attainment in a different example. It does not certify this collision.
 
@@ -241,6 +285,8 @@ Vanishing, inversion, scalar images, basis images and multiplication data certif
 
 [Back to the index](#find-a-statement)
 
+[Selected build](reproducibility.md#selected) · `lake build +Equality.Certificate:olean`
+
 ## Generic incidence
 
 <a name="paper-theorem-6-1"></a>
@@ -253,6 +299,8 @@ The incidence chart gives the integral generic fiber after localization. Dominan
 
 [`PolarVolumes.Incidence.incidenceIrreducibility`](../formalization/Results/CoordinateRing.lean#L176) · [`PolarVolumes.Incidence.incidenceDominanceAndDensity`](../formalization/Results/MinimumDensity.lean#L155) · [`PolarVolumes.Incidence.incidenceGenericFiniteness`](../formalization/Results/IncidenceFiber.lean#L66) · [`PolarVolumes.Incidence.genericValueField`](../formalization/Results/GenericValue.lean#L118) · [`PolarVolumes.Incidence.criticalPoints`](../formalization/Results/CoordinateRing.lean#L82) · [`PolarVolumes.Incidence.exists_separated_open`](../formalization/Results/Separation.lean#L326) · [`PolarVolumes.Incidence.specialized_separation`](../formalization/Results/Separation.lean#L343) · [`RoundTwo.Scalar.R7_SCALAR`](../formalization/RoundTwo/Scalar.lean#L9) · [`RoundTwo.Scalar.R7_OPEN`](../formalization/RoundTwo/Scalar.lean#L12)
 
+[Complete build](reproducibility.md#complete) · `lake build`. The thirteen-target selection omits `Results.MinimumDensity`.
+
 <a name="paper-lemma-6-2"></a>
 
 ### Lemma 6.2 · Generic boundary conditions
@@ -262,6 +310,8 @@ The incidence chart gives the integral generic fiber after localization. Dominan
 The bundled boundary conclusion contains the tests at infinity, singular points and poles. Attribution to the literature is a separate matter.
 
 [`RoundTwo.Boundary.R6a_BOUNDARY`](../formalization/RoundTwo/Boundary.lean#L57)
+
+[Selected build](reproducibility.md#selected) · `lake build +Sharp.Maximum:olean`
 
 <a name="paper-proposition-6-3"></a>
 
@@ -275,6 +325,8 @@ The total quotient, contribution of the nodes and localized dimension give the c
 
 [Back to the index](#find-a-statement)
 
+[Selected build](reproducibility.md#selected) · `lake build +Sharp.Maximum:olean`
+
 ## Specialization
 
 <a name="paper-lemma-7-1"></a>
@@ -286,6 +338,8 @@ The total quotient, contribution of the nodes and localized dimension give the c
 The indexed primitive polynomial version and the application are formal, using LeanPOLY. The paper gives a broader fraction-field reduction with exclusions and invokes Serre for progression avoidance.
 
 [`Pilot.progression`](../formalization/Pilot/Arithmetic.lean#L69) · [`RoundTwoPlus.primitiveLift`](../formalization/RoundTwoPlus/Primitive.lean#L16) · [`RoundTwoPlus.descent`](../formalization/RoundTwoPlus/Incidence.lean#L12) · [`Sharp.progression`](../formalization/Sharp/Recovery.lean#L33)
+
+[Selected build](reproducibility.md#selected) · `lake build +Sharp.Maximum:olean`
 
 <a name="paper-proposition-7-2"></a>
 
@@ -299,6 +353,8 @@ Combine density in the chamber with rational realization and scaling to a lattic
 
 [Back to the index](#find-a-statement)
 
+[Selected build](reproducibility.md#selected) · `lake build +Point.Maximum:olean`
+
 ## Integral frames
 
 <a name="paper-theorem-8-1"></a>
@@ -311,6 +367,8 @@ Round the real threshold upward to a natural number. Retain the horizontal order
 
 [`Toric.tall_minimizer`](../formalization/Toric/Bend.lean#L80) · [`Toric.tall_chamber`](../formalization/Toric/Bend.lean#L57) · [`Sharp.identify`](../formalization/Sharp/Maximum.lean#L29)
 
+[Selected build](reproducibility.md#selected) · `lake build +Toric.Many:olean`
+
 <a name="paper-lemma-8-2"></a>
 
 ### Lemma 8.2 · Bending an integral chain
@@ -321,6 +379,8 @@ Complete unused frame residues, then project the constructed parameters to the c
 
 [`Toric.tall_construct`](../formalization/Toric/Bend.lean#L34) · [`Sharp.B1`](../formalization/Sharp/Chain.lean#L56) · [`Sharp.anchored`](../formalization/Sharp/Anchored.lean#L7)
 
+[Complete build](reproducibility.md#complete) · `lake build`. The thirteen-target selection omits `Sharp.Anchored`.
+
 <a name="paper-lemma-8-3"></a>
 
 ### Lemma 8.3 · The frame chamber
@@ -330,6 +390,8 @@ Complete unused frame residues, then project the constructed parameters to the c
 Read off the ordered chain, positive frame determinant, nonvanishing and transformed fan from the same chamber construction.
 
 [`Toric.tall_chamber`](../formalization/Toric/Bend.lean#L57) · [`Sharp.chamber`](../formalization/Sharp/Chamber.lean#L107) · [`Sharp.C1`](../formalization/Sharp/Covariance.lean#L146)
+
+[Selected build](reproducibility.md#selected) · `lake build +Toric.Many:olean`
 
 <a name="paper-proposition-8-4"></a>
 
@@ -343,6 +405,8 @@ The substitution equivalence includes both inverse identities after inverting th
 
 [Back to the index](#find-a-statement)
 
+[Selected build](reproducibility.md#selected) · `lake build +Sharp.Maximum:olean`
+
 ## Intrinsic geometry
 
 <a name="paper-proposition-9-1"></a>
@@ -355,6 +419,8 @@ The intrinsic cone and strata are formal. The topology theorem gives at most k +
 
 [`Geo.domain`](../formalization/Geo/ForwardDomain.lean#L194) · [`Geo.globalMoment`](../formalization/Geo/Geometry.lean#L21) · [`Geo.cone`](../formalization/Geo/Geometry.lean#L34) · [`Geo.sideModel`](../formalization/Geo/Side.lean#L21) · [`Geo.facets`](../formalization/Geo/Geometry.lean#L46) · [`Geo.strata`](../formalization/Geo/Geometry.lean#L67) · [`Extremal.topology`](../formalization/Extremal/Topology.lean#L23) · [`Geo.Forward.Link`](../formalization/Geo/ForwardLink.lean#L17) · [`Geo.Forward.Eligible`](../formalization/Geo/ForwardEligible.lean#L21)
 
+[Selected build](reproducibility.md#selected) · `lake build +Extremal.Results:olean`
+
 <a name="paper-lemma-9-2"></a>
 
 ### Lemma 9.2 · Height and mean identity
@@ -364,6 +430,8 @@ The intrinsic cone and strata are formal. The topology theorem gives at most k +
 Use constant divergence and the integrated mean relation, with the factor two in the unit-level moment pairing.
 
 [`Extremal.height`](../formalization/Extremal/Trace.lean#L61) · [`Extremal.mean`](../formalization/Extremal/Mean.lean#L27)
+
+[Selected build](reproducibility.md#selected) · `lake build +Extremal.Results:olean`
 
 <a name="paper-lemma-9-3"></a>
 
@@ -375,6 +443,8 @@ Radial integration and the pushforward supply the angular measure. The cap ident
 
 [`Extremal.radial`](../formalization/Extremal/Radial.lean#L72) · [`Extremal.pushforward`](../formalization/Extremal/Measure.lean#L70) · [`Extremal.cap_value`](../formalization/Extremal/Polygon.lean#L29) · [`Extremal.minimum`](../formalization/Extremal/Reeb.lean#L24)
 
+[Selected build](reproducibility.md#selected) · `lake build +Extremal.Results:olean`
+
 <a name="paper-proposition-9-4"></a>
 
 ### Proposition 9.4 · The polar slice
@@ -385,6 +455,8 @@ Reconstruct the rational slice and its minimizing point. The general factor 2/(2
 
 [`Extremal.polygon`](../formalization/Extremal/Polygon.lean#L55) · [`Extremal.SliceFrame.cap_formula`](../formalization/Extremal/Polygon.lean#L39) · [`Extremal.SliceFrame.reconstruct`](../formalization/Extremal/Coord.lean#L107) · [`Toric.Competitor.slice`](../formalization/Toric/Reeb.lean#L64) · [`Toric.SliceData`](../formalization/Toric/Reeb.lean#L46)
 
+[Selected build](reproducibility.md#selected) · `lake build +Toric.Reeb:olean`
+
 <a name="paper-proposition-9-5"></a>
 
 ### Proposition 9.5 · Realization from diagrams
@@ -394,6 +466,8 @@ Reconstruct the rational slice and its minimizing point. The general factor 2/(2
 The constructed family has actual metrics, simple connectivity, rational Betti number and measured volume. The printed assertion for every admissible diagram uses external existence and deformation results. Integral topology and the integral first Chern class also use conventional arguments.
 
 [`Fwd.goodFan`](../formalization/Fwd/Cone.lean#L100) · [`Fwd.realize`](../formalization/Fwd/Metric.lean#L26) · [`Fwd.simplyConnected`](../formalization/Fwd/Connectivity.lean#L69) · [`Fwd.betti`](../formalization/Fwd/Betti.lean#L71) · [`Fwd.volume`](../formalization/Fwd/Volume.lean#L19) · [`Fwd.attainment`](../formalization/Fwd/Forward.lean#L27)
+
+[Selected build](reproducibility.md#selected) · `lake build +Extremal.Results:olean`
 
 <a name="paper-lemma-9-6"></a>
 
@@ -409,6 +483,8 @@ The [orbit construction](../formalization/Strengthening/RankOrbit.lean) identifi
 
 [Back to the index](#find-a-statement)
 
+[Selected build](reproducibility.md#selected) · `lake build +Strengthening.Rank:olean`
+
 ## Examples and characters
 
 <a name="paper-theorem-11-1"></a>
@@ -417,9 +493,11 @@ The [orbit construction](../formalization/Strengthening/RankOrbit.lean) identifi
 
 **Partial** · p. 41 · `thm:comparisons`
 
-The `Occurs` witnesses give the paired volume degrees and closure ranks. The link conditions used here include path connectivity. Simple connectivity of these examples requires the lattice and homotopy argument of §9 (Proposition 9.5). The smooth connected-sum identification in §11 uses the cited classification. Additional field comparisons in these examples use the printed arithmetic.
+Read `Occurs 5 3 11` in order as five vertices, closure rank three and normalized volume degree eleven. Here the second Betti number is two. The link conditions used here include path connectivity. Simple connectivity of these examples requires the lattice and homotopy argument of §9 (Proposition 9.5). The smooth connected-sum identification in §11 uses the cited classification. Additional field comparisons in these examples use the printed arithmetic.
 
 [`PolarVolumes.Plus.rankTwo`](../formalization/Results/PlusCompare.lean#L30) · [`PolarVolumes.Plus.rankThree`](../formalization/Results/PlusCompare.lean#L37) · [`PolarVolumes.Plus.noDegreeLaw`](../formalization/Results/PlusCompare.lean#L56) · [`PolarVolumes.Plus.noVertexLaw`](../formalization/Results/PlusCompare.lean#L64)
+
+[Selected build](reproducibility.md#selected) · `lake build +Applications.Metrics:olean`
 
 <a name="paper-lemma-12-1"></a>
 
@@ -430,6 +508,8 @@ The `Occurs` witnesses give the paired volume degrees and closure ranks. The lin
 The bound d − 1 holds for natural slopes and hence for positive integer slopes.
 
 [`Toric.badSlopes`](../formalization/Toric/Slope.lean#L14)
+
+[Selected build](reproducibility.md#selected) · `lake build +Toric.Many:olean`
 
 <a name="paper-corollary-12-2"></a>
 
@@ -443,6 +523,8 @@ Expand member and properties in SmallLink. Each record contains the data of a re
 
 [Back to the index](#find-a-statement)
 
+[Selected build](reproducibility.md#selected) · `lake build +Strengthening.SmallLink:olean`
+
 ## The determinant cubic
 
 <a name="paper-proposition-13-1"></a>
@@ -455,6 +537,8 @@ Combine positivity, both moments and the cyclic shift with the two tuple-field i
 
 [`Strengthening.II1_formula`](../formalization/Strengthening/Cells.lean#L209) · [`Strengthening.II1_fields`](../formalization/Strengthening/Cells.lean#L261) · [`Strengthening.II1_covariance`](../formalization/Strengthening/CellsCov.lean#L8)
 
+[Selected build](reproducibility.md#selected) · `lake build +Strengthening.CellsTransport:olean`
+
 <a name="paper-theorem-13-2"></a>
 
 ### Theorem 13.2 · Fiber and global maxima
@@ -464,6 +548,8 @@ Combine positivity, both moments and the cyclic shift with the two tuple-field i
 The chain expansion and the mass-zero strict inequality give the fiber result. Global optimality includes boundary vanishing. Both global and field results take the polar minimizer and uniqueness as hypotheses. For actual hulls [GlobalPolygon](../formalization/Strengthening/GlobalPolygon.lean) supplies global_polygon and global_admissible via the interior and area dictionaries. The second retains the integral ordering. The normalized maximum generates the scalar field.
 
 [`Strengthening.II2_chain`](../formalization/Strengthening/Cubic.lean#L28) · [`Strengthening.II2_mass`](../formalization/Strengthening/Cubic.lean#L200) · [`Strengthening.II2_fiber`](../formalization/Strengthening/Cubic.lean#L224) · [`Strengthening.II2_global`](../formalization/Strengthening/GlobalBase.lean#L147) · [`Strengthening.II2_fields`](../formalization/Strengthening/Global.lean#L63)
+
+[Selected build](reproducibility.md#selected) · `lake build +Strengthening.GlobalPolygon:olean`
 
 <a name="paper-corollary-13-3"></a>
 
@@ -476,6 +562,8 @@ Expand ToricOptimum and ToricScale in the all-frames result. The coordinate cubi
 [`Strengthening.II2_toric`](../formalization/Strengthening/Toric.lean#L120)
 
 [Back to the index](#find-a-statement)
+
+[Selected build](reproducibility.md#selected) · `lake build +Strengthening.Toric:olean`
 
 ## Appendices
 
@@ -497,6 +585,8 @@ The image description, kernel equality and pair recurrence yield the rank and pa
 
 [`Wach.R13_DATA_IMAGE`](../formalization/Wach/R13_DATA_IMAGE.lean#L230) · [`Wach.weight_ker`](../formalization/Wach/R13_DATA_IMAGE.lean#L125) · [`Wach.pair_recur`](../formalization/Wach/R13_DATA_IMAGE.lean#L40)
 
+[Complete build](reproducibility.md#complete) · `lake build`. The thirteen-target selection omits `Wach.R13_DATA_IMAGE`.
+
 <a name="paper-theorem-c-2"></a>
 
 ### Theorem C.2 · Quadrilateral likelihood
@@ -506,6 +596,8 @@ The image description, kernel equality and pair recurrence yield the rank and pa
 The image and tangent test plus simplicity of the scalar roots give the likelihood count. The classification includes parallel cases.
 
 [`Wach.R14_CLASSIFICATION`](../formalization/Wach/R14_CLASSIFICATION.lean#L60) · [`Wach.R14_GENERIC`](../formalization/Wach/R14_GENERIC.lean#L106) · [`Wach.Margins.simple`](../formalization/Wach/Margins.lean#L53) · [`Wach.R14_PARALLEL`](../formalization/Wach/R14_PARALLEL.lean#L13)
+
+[Selected build](reproducibility.md#selected) · `lake build +Wach.R15_COMPARISON:olean`
 
 <a name="paper-theorem-c-3"></a>
 
@@ -517,6 +609,7 @@ The table treats the polar, free and data systems separately on the same polygon
 
 [`Wach.R15_COMPARISON`](../formalization/Wach/R15_COMPARISON.lean#L26)
 
+[Selected build](reproducibility.md#selected) · `lake build +Wach.R15_COMPARISON:olean`
 
 <a name="paper-lemma-d-1"></a>
 
@@ -527,6 +620,8 @@ The table treats the polar, free and data systems separately on the same polygon
 Restrict the ambient linear functional in the first conjunct to closed chains. The proof includes the nondeletable quadrilateral.
 
 [`Strengthening.II2_index`](../formalization/Strengthening/Cubic.lean#L107)
+
+[Selected build](reproducibility.md#selected) · `lake build +Strengthening.GlobalPolygon:olean`
 
 <a name="examples"></a>
 

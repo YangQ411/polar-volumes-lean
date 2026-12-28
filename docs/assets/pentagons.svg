@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="990" height="528" viewBox="0 0 720 384" role="img" aria-labelledby="title desc">
+<title id="title">Two pentagons and the MSY prediction</title>
+<desc id="desc">At second Betti number 2 and Reeb rank 3 the MSY rank prediction gives 4. The normalized volume degrees are 8 for O and 11 for P11. The maximum is 11. The two lattice scales agree. Crosses show approximate Santaló points.</desc>
+<rect x="1" y="1" width="718" height="382" rx="13" fill="#f7fafc" stroke="#c8d7e0" stroke-width="2"/>
+<text x="360" y="39" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="600" fill="#123650" text-anchor="middle">Reeb rank 3   ·   k = 2   ·   MSY prediction 4</text>
+<path d="M28 58L692 58" stroke="#ccdae2" stroke-width="1.4"/>
+<path d="M360 78L360 321" stroke="#ccdae2" stroke-width="1.4"/>
+<g id="diagram-1">
+<polygon points="142,281 182,241 222,81 182,121 142,241" stroke="#123650" stroke-width="3.5" stroke-linejoin="round" fill="#c2def1"/>
+<circle cx="62" cy="281" r="1.8" fill="#93a7b3"/>
+<circle cx="62" cy="241" r="1.8" fill="#93a7b3"/>
+<circle cx="62" cy="201" r="1.8" fill="#93a7b3"/>
+<circle cx="62" cy="161" r="1.8" fill="#93a7b3"/>
+<circle cx="62" cy="121" r="1.8" fill="#93a7b3"/>
+<circle cx="62" cy="81" r="1.8" fill="#93a7b3"/>
+<circle cx="102" cy="281" r="1.8" fill="#93a7b3"/>
+<circle cx="102" cy="241" r="1.8" fill="#93a7b3"/>
+<circle cx="102" cy="201" r="1.8" fill="#93a7b3"/>
+<circle cx="102" cy="161" r="1.8" fill="#93a7b3"/>
+<circle cx="102" cy="121" r="1.8" fill="#93a7b3"/>
+<circle cx="102" cy="81" r="1.8" fill="#93a7b3"/>
+<circle cx="142" cy="281" r="5" fill="#123650"/>
+<circle cx="142" cy="241" r="5" fill="#123650"/>
+<circle cx="142" cy="201" r="1.8" fill="#93a7b3"/>
+<circle cx="142" cy="161" r="1.8" fill="#93a7b3"/>
+<circle cx="142" cy="121" r="1.8" fill="#93a7b3"/>
+<circle cx="142" cy="81" r="1.8" fill="#93a7b3"/>
+<circle cx="182" cy="281" r="1.8" fill="#93a7b3"/>
+<circle cx="182" cy="241" r="5" fill="#123650"/>
+<circle cx="182" cy="201" r="1.8" fill="#93a7b3"/>
+<circle cx="182" cy="161" r="1.8" fill="#93a7b3"/>
+<circle cx="182" cy="121" r="5" fill="#123650"/>
+<circle cx="182" cy="81" r="1.8" fill="#93a7b3"/>
+<circle cx="222" cy="281" r="1.8" fill="#93a7b3"/>
+<circle cx="222" cy="241" r="1.8" fill="#93a7b3"/>
+<circle cx="222" cy="201" r="1.8" fill="#93a7b3"/>
+<circle cx="222" cy="161" r="1.8" fill="#93a7b3"/>
+<circle cx="222" cy="121" r="1.8" fill="#93a7b3"/>
+<circle cx="222" cy="81" r="5" fill="#123650"/>
+<circle cx="262" cy="281" r="1.8" fill="#93a7b3"/>
+<circle cx="262" cy="241" r="1.8" fill="#93a7b3"/>
+<circle cx="262" cy="201" r="1.8" fill="#93a7b3"/>
+<circle cx="262" cy="161" r="1.8" fill="#93a7b3"/>
+<circle cx="262" cy="121" r="1.8" fill="#93a7b3"/>
+<circle cx="262" cy="81" r="1.8" fill="#93a7b3"/>
+<circle cx="302" cy="281" r="1.8" fill="#93a7b3"/>
+<circle cx="302" cy="241" r="1.8" fill="#93a7b3"/>
+<circle cx="302" cy="201" r="1.8" fill="#93a7b3"/>
+<circle cx="302" cy="161" r="1.8" fill="#93a7b3"/>
+<circle cx="302" cy="121" r="1.8" fill="#93a7b3"/>
+<circle cx="302" cy="81" r="1.8" fill="#93a7b3"/>
+<g transform="translate(179.173683 184.404477)" stroke-linecap="round">
+<path d="M-6 -6L6 6M-6 6L6 -6" stroke="#ffffff" stroke-width="8"/>
+<path d="M-6 -6L6 6M-6 6L6 -6" stroke="#be4119" stroke-width="4.5"/>
+</g>
+</g>
+<text x="182" y="323" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#123650" text-anchor="middle">O   ·   Degree 8</text>
+<g id="diagram-2">
+<polygon points="478,261 518,261 598,221 558,101 478,221" stroke="#00665e" stroke-width="3.5" stroke-linejoin="round" fill="#b5e6d9"/>
+<circle cx="438" cy="261" r="1.8" fill="#93a7b3"/>
+<circle cx="438" cy="221" r="1.8" fill="#93a7b3"/>
+<circle cx="438" cy="181" r="1.8" fill="#93a7b3"/>
+<circle cx="438" cy="141" r="1.8" fill="#93a7b3"/>
+<circle cx="438" cy="101" r="1.8" fill="#93a7b3"/>
+<circle cx="478" cy="261" r="5" fill="#00665e"/>
+<circle cx="478" cy="221" r="5" fill="#00665e"/>
+<circle cx="478" cy="181" r="1.8" fill="#93a7b3"/>
+<circle cx="478" cy="141" r="1.8" fill="#93a7b3"/>
+<circle cx="478" cy="101" r="1.8" fill="#93a7b3"/>
+<circle cx="518" cy="261" r="5" fill="#00665e"/>
+<circle cx="518" cy="221" r="1.8" fill="#93a7b3"/>
+<circle cx="518" cy="181" r="1.8" fill="#93a7b3"/>
+<circle cx="518" cy="141" r="1.8" fill="#93a7b3"/>
+<circle cx="518" cy="101" r="1.8" fill="#93a7b3"/>
+<circle cx="558" cy="261" r="1.8" fill="#93a7b3"/>
+<circle cx="558" cy="221" r="1.8" fill="#93a7b3"/>
+<circle cx="558" cy="181" r="1.8" fill="#93a7b3"/>
+<circle cx="558" cy="141" r="1.8" fill="#93a7b3"/>
+<circle cx="558" cy="101" r="5" fill="#00665e"/>
+<circle cx="598" cy="261" r="1.8" fill="#93a7b3"/>
+<circle cx="598" cy="221" r="5" fill="#00665e"/>
+<circle cx="598" cy="181" r="1.8" fill="#93a7b3"/>
+<circle cx="598" cy="141" r="1.8" fill="#93a7b3"/>
+<circle cx="598" cy="101" r="1.8" fill="#93a7b3"/>
+<circle cx="638" cy="261" r="1.8" fill="#93a7b3"/>
+<circle cx="638" cy="221" r="1.8" fill="#93a7b3"/>
+<circle cx="638" cy="181" r="1.8" fill="#93a7b3"/>
+<circle cx="638" cy="141" r="1.8" fill="#93a7b3"/>
+<circle cx="638" cy="101" r="1.8" fill="#93a7b3"/>
+<g transform="translate(540.129925 195.162060)" stroke-linecap="round">
+<path d="M-6 -6L6 6M-6 6L6 -6" stroke="#ffffff" stroke-width="8"/>
+<path d="M-6 -6L6 6M-6 6L6 -6" stroke="#be4119" stroke-width="4.5"/>
+</g>
+</g>
+<text x="538" y="323" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#00665e" text-anchor="middle">P₁₁   ·   Degree 11</text>
+<text x="360" y="362" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="500" fill="#123650" text-anchor="middle">Normalized volume degree   ·   D(2) = 11</text>
+</svg>
