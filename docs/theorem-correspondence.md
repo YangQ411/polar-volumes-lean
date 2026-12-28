@@ -2,7 +2,7 @@
 
 [Proof directory](../README.md#proof-directory) · [Coverage](formalization-scope.md) · [Proof architecture](proof-architecture.md) · [Declaration index](declarations.md) · [Verification](reproducibility.md)
 
-Find a printed number, subject or LaTeX label in the [27 December 2026 edition](edition.md). Open a statement for the assumptions and the correspondence, then a qualified name for a source line. To find the same line in an editor, search for the last part of the name within the indicated file.
+Find a printed number, subject or LaTeX label in the [28 December 2026 edition](edition.md). Open a statement for the assumptions and the correspondence, then a qualified name for a source line. To find the same line in an editor, search for the last part of the name within the indicated file.
 
 ## Find a statement
 
@@ -12,15 +12,15 @@ The four principal theorems have **collective** coverage. Each uses several form
 
 | Statement | Subject | Page | Coverage |
 | --- | --- | ---: | --- |
-| [Theorem A](#paper-theorem-a) | Sharp polar degrees | 5 | Collective |
-| [Theorem B](#paper-theorem-b) | Length and equality | 6 | Collective |
+| [Theorem A](#paper-theorem-a) | Sharp polar degrees | 4 | Collective |
+| [Theorem B](#paper-theorem-b) | Length and equality | 5 | Collective |
 | [Theorem C](#paper-theorem-c) | Sharp degrees and Reeb rank | 5 | Collective |
-| [Theorem D](#paper-theorem-d) | Characters on extremal links | 7 | Collective |
+| [Theorem D](#paper-theorem-d) | Characters on extremal links | 6 | Collective |
 | [Proposition 3.1](#paper-proposition-3-1) | Strict chambers and reconstruction | 11 | Collective |
 | [Lemma 3.2](#paper-lemma-3-2) | Interior minimizer and stationarity | 12 | Collective |
-| [Lemma 3.3](#paper-lemma-3-3) | Homogeneous numerator and apex | 13 | Collective |
-| [Proposition 3.4](#paper-proposition-3-4) | The rational-line bound | 14 | Full |
-| [Theorem 4.1](#paper-theorem-4-1) | Length for every presentation | 15 | Collective |
+| [Lemma 3.3](#paper-lemma-3-3) | Homogeneous numerator and apex | 12 | Collective |
+| [Proposition 3.4](#paper-proposition-3-4) | Rational-line restriction | 14 | Full |
+| [Theorem 4.1](#paper-theorem-4-1) | Length for every presentation | 14 | Collective |
 | [Lemma 4.2](#paper-lemma-4-2) | Local ideals at crossings | 15 | Partial |
 | [Lemma 4.3](#paper-lemma-4-3) | Common factors of the derivatives | 16 | Collective |
 | [Lemma 4.4](#paper-lemma-4-4) | Kernel of restriction to crossing jets | 17 | Collective |
@@ -28,12 +28,12 @@ The four principal theorems have **collective** coverage. Each uses several form
 | [Proposition 5.2](#paper-proposition-5-2) | Equivalent tests for equality | 20 | Full |
 | [Proposition 5.3](#paper-proposition-5-3) | Defects in scalar degree | 21 | Collective |
 | [Proposition 5.5](#paper-proposition-5-5) | Finite rational certificate | 22 | Partial |
-| [Theorem 6.1](#paper-theorem-6-1) | Generic field and recovery | 23 | Collective |
+| [Theorem 6.1](#paper-theorem-6-1) | The area generates the generic critical field | 23 | Collective |
 | [Lemma 6.2](#paper-lemma-6-2) | Generic boundary conditions | 23 | Full |
 | [Proposition 6.3](#paper-proposition-6-3) | Generic valid length | 24 | Collective |
 | [Lemma 7.1](#paper-lemma-7-1) | Specialization on a progression | 28 | Partial |
 | [Proposition 7.2](#paper-proposition-7-2) | Density and scalar attainment | 30 | Collective |
-| [Theorem 8.1](#paper-theorem-8-1) | Arbitrarily tall maximizers | 30 | Collective |
+| [Theorem 8.1](#paper-theorem-8-1) | Full degree with a prescribed corner and height | 30 | Collective |
 | [Lemma 8.2](#paper-lemma-8-2) | Bending an integral chain | 31 | Collective |
 | [Lemma 8.3](#paper-lemma-8-3) | The frame chamber | 32 | Collective |
 | [Proposition 8.4](#paper-proposition-8-4) | Invertible rational substitution | 33 | Full |
@@ -50,10 +50,10 @@ The four principal theorems have **collective** coverage. Each uses several form
 | [Theorem 13.2](#paper-theorem-13-2) | Fiber and global maxima | 47 | Collective |
 | [Corollary 13.3](#paper-corollary-13-3) | Toric scaling | 48 | Full |
 | [Lemma A.1](#paper-lemma-a-1) | Two tests for a power basis | 52 | Conventional |
-| [Lemma C.1](#paper-lemma-c-1) | Data image and alternating kernel | 60 | Collective |
-| [Theorem C.2](#paper-theorem-c-2) | Quadrilateral likelihood | 62 | Collective |
+| [Lemma C.1](#paper-lemma-c-1) | Data image and alternating kernel | 59 | Collective |
+| [Theorem C.2](#paper-theorem-c-2) | Quadrilateral likelihood | 61 | Collective |
 | [Theorem C.3](#paper-theorem-c-3) | Comparison of exponent families | 62 | Full |
-| [Lemma D.1](#paper-lemma-d-1) | The negative subspace | 67 | Full |
+| [Lemma D.1](#paper-lemma-d-1) | The negative subspace | 66 | Full |
 
 ## Build choices
 
@@ -67,7 +67,7 @@ For six entries, the standard thirteen targets together miss a module needed for
 
 ### Theorem A · Sharp polar degrees
 
-**Collective** · p. 5 · `thm:A`
+**Collective** · p. 4 · `thm:A`
 
 Let P be a rational convex polygon with interior and n ≥ 3 extreme vertices. Its minimum polar area is positive and its unique minimizer is the Santaló point. The minimum generates a subfield of the joint coordinate field of that point. The point field degree over ℚ is at most the length of the localized critical algebra, which is at most B(n) = 2n² − 11n + 16.
 
@@ -81,7 +81,7 @@ Let P be a rational convex polygon with interior and n ≥ 3 extreme vertices. I
 
 ### Theorem B · Length and equality
 
-**Collective** · p. 6 · `thm:B`
+**Collective** · p. 5 · `thm:B`
 
 Fix the cyclic order, rational interior origin and presentation of §1.3. The entire localized critical algebra has length at most B(n), counting multiplicities. Evaluation at the translated minimizer has image the point field and sends the distinguished value to the minimum.
 
@@ -115,7 +115,7 @@ The formal upper bound uses a facet inequality. The printed proof uses the exact
 
 ### Theorem D · Characters on extremal links
 
-**Collective** · p. 7 · `thm:D`
+**Collective** · p. 6 · `thm:D`
 
 On every cone in Theorem C, a regular character with nonzero exponent has positive weight in the Reeb field. Regular exponents include the boundary. Some weight generates this field on each cone. The maximum weight degree over all such pairs for fixed k is D(k). At rank three the weight map is injective on the entire character lattice.
 
@@ -159,7 +159,7 @@ The directional second derivative is a positive sum, giving strict convexity on 
 
 ### Lemma 3.3 · Homogeneous numerator and apex
 
-**Collective** · p. 13 · `lem:apex`
+**Collective** · p. 12 · `lem:apex`
 
 Combine homogeneity, independence of the auxiliary apex and restriction to a support. The line coefficient includes the factor one half.
 
@@ -169,7 +169,7 @@ Combine homogeneity, independence of the auxiliary apex and restriction to a sup
 
 <a name="paper-proposition-3-4"></a>
 
-### Proposition 3.4 · The rational-line bound
+### Proposition 3.4 · Rational-line restriction
 
 **Full** · p. 14 · `prop:line`
 
@@ -187,7 +187,7 @@ The finite rational hull may have redundant generators. Use the actual interior 
 
 ### Theorem 4.1 · Length for every presentation
 
-**Collective** · p. 15 · `thm:uniform-length`
+**Collective** · p. 14 · `thm:uniform-length`
 
 The full localization has the universal upper bound. Nonzero unital evaluation at the real minimum gives the lower bound, even when critical values coincide.
 
@@ -291,7 +291,7 @@ Vanishing, inversion, scalar images, basis images and multiplication data certif
 
 <a name="paper-theorem-6-1"></a>
 
-### Theorem 6.1 · Generic field and recovery
+### Theorem 6.1 · The area generates the generic critical field
 
 **Collective** · p. 23 · `thm:generic-field`
 
@@ -359,7 +359,7 @@ Combine density in the chamber with rational realization and scaling to a lattic
 
 <a name="paper-theorem-8-1"></a>
 
-### Theorem 8.1 · Arbitrarily tall maximizers
+### Theorem 8.1 · Full degree with a prescribed corner and height
 
 **Collective** · p. 30 · `thm:tall`
 
@@ -579,7 +579,7 @@ The general determinant and modular criterion is proved in the appendix. The ari
 
 ### Lemma C.1 · Data image and alternating kernel
 
-**Collective** · p. 60 · `lem:wach-data`
+**Collective** · p. 59 · `lem:wach-data`
 
 The image description, kernel equality and pair recurrence yield the rank and parity distinction.
 
@@ -591,7 +591,7 @@ The image description, kernel equality and pair recurrence yield the rank and pa
 
 ### Theorem C.2 · Quadrilateral likelihood
 
-**Collective** · p. 62 · `thm:wach-likelihood`
+**Collective** · p. 61 · `thm:wach-likelihood`
 
 The image and tangent test plus simplicity of the scalar roots give the likelihood count. The classification includes parallel cases.
 
@@ -615,7 +615,7 @@ The table treats the polar, free and data systems separately on the same polygon
 
 ### Lemma D.1 · The negative subspace
 
-**Full** · p. 67 · `lem:chain-index`
+**Full** · p. 66 · `lem:chain-index`
 
 Restrict the ambient linear functional in the first conjunct to closed chains. The proof includes the nondeletable quadrilateral.
 

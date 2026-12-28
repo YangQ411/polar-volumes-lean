@@ -4,11 +4,13 @@
 
 ## Which paper does this code accompany?
 
-Yang Qu, *Sharp algebraic degrees of minimum polar areas and toric Sasaki–Einstein volumes*, manuscript dated **27 December 2026**, 70 pages. The public manuscript link is pending. Page references, theorem numbers and LaTeX labels in this repository refer to that edition.
+Yang Qu, *Sharp algebraic degrees of minimum polar areas and toric Sasaki–Einstein volumes*, manuscript dated **28 December 2026**, 69 pages. Page references, theorem numbers and LaTeX labels in this repository refer to that edition.
 
-**Polar Volumes Companion, version 1.0** identifies the original combined paper and code. **Polar Volumes Lean** is the separate software distribution. Its first intended version is **1.0.0**, currently unreleased. The Lake package version `SharpDegrees 0.1.0` describes the underlying library.
+**Polar Volumes Lean** contains the formal proofs and arithmetic programs. Reference [36] in the manuscript identifies revision `7f791dec67b7` of these sources. The [statement guide](theorem-correspondence.md) gives the pages in the edition above. Use statement numbers and LaTeX labels to compare editions.
 
-The complete Lean tree, toolchain and dependency pins, arithmetic programs, declaration index and audit driver are unchanged. The software distribution revises the guides and adds navigation, citation metadata and static checks. Only the programs and their license remain under `manuscript/scripts/`, so the instructions on p. 51 still apply. The paper and its production sources are distributed separately.
+**Polar Volumes Companion, version 1.0** identifies the earlier combined paper and code. The version `SharpDegrees 0.1.0` in the Lake configuration identifies the Lean library. Neither number denotes a release of Polar Volumes Lean.
+
+The [reproduction guide](reproducibility.md) gives the commands for the two programs in [manuscript/scripts](../manuscript/scripts/), the Lean builds and the declaration audit.
 
 ## How to cite the work
 
@@ -19,14 +21,16 @@ Cite the paper for mathematical results. For a calculation or formal proof inspe
   author = {Qu, Yang},
   title  = {Sharp algebraic degrees of minimum polar areas and toric {Sasaki--Einstein} volumes},
   year   = {2026},
-  note   = {Manuscript dated 27 December 2026}
+  note   = {Manuscript dated 28 December 2026}
 }
 
 @misc{QuPolarVolumesLean,
   author = {Qu, Yang},
-  title  = {Polar Volumes {Lean}},
-  note   = {Unreleased software for the manuscript dated 27 December 2026}
+  title  = {{Polar Volumes Lean}},
+  year   = {2026},
+  url    = {https://github.com/YangQ411/polar-volumes-lean},
+  note   = {Research software, revision 7f791dec67b7}
 }
 ```
 
-Append the revision used to the software note. For a released version use its actual version, date and persistent identifier when available. Keep the edition date if the published numbering changes.
+The software example identifies the sources cited in the paper. If you use another revision, give its identifier and year.

@@ -1,8 +1,8 @@
 # Change history
 
-## Unreleased
+## Separate software distribution
 
-The first independent edition of Polar Volumes Lean is intended as version 1.0.0.
+- Align the statement guide and citation examples with the 69-page manuscript dated 28 December 2026.
 
 - Link the principal results to their proof components and illustrate two rank-three pentagons at fixed second Betti number with a direct route to their arithmetic checks.
 - Separate selective and clean builds and document the independent Ubuntu reproduction with reused external dependencies.

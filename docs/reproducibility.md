@@ -45,7 +45,7 @@ Expect the theorem at line 138 for the tree above. The static check should repor
 
 ## B · Reproduce the exact examples
 
-Use Python 3 with working virtual environments and pip. The independent Linux run used Python 3.12.3, SymPy 1.14.0 and mpmath 1.3.0. The paper reports Python 3.11.1 for the earlier run. Start at the checkout root with an unused environment path. Leave `PYTHONOPTIMIZE` unset and assertions enabled.
+Use Python 3 with working virtual environments and pip. The independent Linux run used Python 3.12.3, SymPy 1.14.0 and mpmath 1.3.0. The original 70-page manuscript in Polar Volumes Companion 1.0 reports Python 3.11.1 and SymPy 1.14.0 for the earlier run. Start at the checkout root with an unused environment path. Leave `PYTHONOPTIMIZE` unset and assertions enabled.
 
 ```sh
 python3 -m venv .venv

@@ -42,8 +42,8 @@ $$D(k) = B(k+3) = 2k^2 + k + 1.$$
 | --- | --- |
 | [**A** · Sharp polar degrees](docs/theorem-correspondence.md#paper-theorem-a) | [Point field bound](formalization/Point/Field.lean#L85) · [Lattice witness](formalization/Sharp/Maximum.lean#L65) · [Joint attainment](formalization/Point/Maximum.lean#L46) |
 | [**B** · Length and equality](docs/theorem-correspondence.md#paper-theorem-b) | [Length](formalization/R4/Main.lean#L11) · [Equality test](formalization/Equality/Main.lean#L23) · [Certificate](formalization/Equality/Certificate.lean#L138) |
-| [**C** · Volumes and Reeb rank](docs/theorem-correspondence.md#paper-theorem-c) | [Volume degree](formalization/Extremal/Results.lean#L28) · [Reeb field](formalization/Toric/Reeb.lean#L144) · [Low rank](formalization/Strengthening/Rank.lean#L71) · [Rank at maximum](formalization/Strengthening/Rank.lean#L100) |
-| [**D** · Character weights](docs/theorem-correspondence.md#paper-theorem-d) | [Generating weight](formalization/Toric/Weights.lean#L48) · [Many generators on one link](formalization/Strengthening/SmallLink.lean#L97) |
+| [**C** · Sharp degrees and Reeb rank](docs/theorem-correspondence.md#paper-theorem-c) | [Volume degree](formalization/Extremal/Results.lean#L28) · [Reeb field](formalization/Toric/Reeb.lean#L144) · [Low rank](formalization/Strengthening/Rank.lean#L71) · [Rank at maximum](formalization/Strengthening/Rank.lean#L100) |
+| [**D** · Characters on extremal links](docs/theorem-correspondence.md#paper-theorem-d) | [Generating weight](formalization/Toric/Weights.lean#L48) · [Many generators on one link](formalization/Strengthening/SmallLink.lean#L97) |
 | [**13.2** · Determinant cubic](docs/theorem-correspondence.md#paper-theorem-13-2) | [Global maximum](formalization/Strengthening/GlobalBase.lean#L147) · [Rational hull](formalization/Strengthening/GlobalPolygon.lean#L63) · [Field recovery](formalization/Strengthening/Global.lean#L63) |
 | [**11.1** · Worked examples](docs/theorem-correspondence.md#paper-theorem-11-1) | [Rank two](formalization/Results/PlusCompare.lean#L30) · [Rank three](formalization/Results/PlusCompare.lean#L37) · [Arithmetic](docs/reproducibility.md#arithmetic) |
 
@@ -134,8 +134,8 @@ The formal upper bound uses a facet inequality. The exact count $k+3$ and genera
 
 ## Citation
 
-Cite Yang Qu’s *Sharp algebraic degrees of minimum polar areas and toric Sasaki–Einstein volumes* for the mathematics. See the [27 December 2026 edition and BibTeX](docs/edition.md). A permanent paper link is pending.
+Cite Yang Qu’s *Sharp algebraic degrees of minimum polar areas and toric Sasaki–Einstein volumes* for the mathematics. See the [28 December 2026 edition and BibTeX](docs/edition.md).
 
-Cite [Polar Volumes Lean](CITATION.cff) separately with the exact revision. Version 1.0.0 is planned and unreleased.
+Cite [Polar Volumes Lean](CITATION.cff) separately with the exact revision.
 
 [Change history](CHANGELOG.md) · [Attribution and component licenses](NOTICES.md). No additional project-wide license is granted.
