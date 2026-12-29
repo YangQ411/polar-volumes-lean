@@ -12,48 +12,48 @@ The four principal theorems have **collective** coverage. Each uses several form
 
 | Statement | Subject | Page | Coverage |
 | --- | --- | ---: | --- |
-| [Theorem A](#paper-theorem-a) | Sharp polar degrees | 4 | Collective |
-| [Theorem B](#paper-theorem-b) | Length and equality | 5 | Collective |
-| [Theorem C](#paper-theorem-c) | Sharp degrees and Reeb rank | 5 | Collective |
-| [Theorem D](#paper-theorem-d) | Characters on extremal links | 6 | Collective |
-| [Proposition 3.1](#paper-proposition-3-1) | Strict chambers and reconstruction | 11 | Collective |
-| [Lemma 3.2](#paper-lemma-3-2) | Interior minimizer and stationarity | 12 | Collective |
-| [Lemma 3.3](#paper-lemma-3-3) | Homogeneous numerator and apex | 12 | Collective |
-| [Proposition 3.4](#paper-proposition-3-4) | Rational-line restriction | 14 | Full |
-| [Theorem 4.1](#paper-theorem-4-1) | Length for every presentation | 14 | Collective |
-| [Lemma 4.2](#paper-lemma-4-2) | Local ideals at crossings | 15 | Partial |
-| [Lemma 4.3](#paper-lemma-4-3) | Common factors of the derivatives | 16 | Collective |
-| [Lemma 4.4](#paper-lemma-4-4) | Kernel of restriction to crossing jets | 17 | Collective |
-| [Proposition 5.1](#paper-proposition-5-1) | Image of minimum evaluation | 19 | Collective |
-| [Proposition 5.2](#paper-proposition-5-2) | Equivalent tests for equality | 20 | Full |
-| [Proposition 5.3](#paper-proposition-5-3) | Defects in scalar degree | 21 | Collective |
-| [Proposition 5.5](#paper-proposition-5-5) | Finite rational certificate | 22 | Partial |
-| [Theorem 6.1](#paper-theorem-6-1) | The area generates the generic critical field | 23 | Collective |
-| [Lemma 6.2](#paper-lemma-6-2) | Generic boundary conditions | 23 | Full |
-| [Proposition 6.3](#paper-proposition-6-3) | Generic valid length | 24 | Collective |
-| [Lemma 7.1](#paper-lemma-7-1) | Specialization on a progression | 28 | Partial |
-| [Proposition 7.2](#paper-proposition-7-2) | Density and scalar attainment | 30 | Collective |
-| [Theorem 8.1](#paper-theorem-8-1) | Full degree with a prescribed corner and height | 30 | Collective |
-| [Lemma 8.2](#paper-lemma-8-2) | Bending an integral chain | 31 | Collective |
-| [Lemma 8.3](#paper-lemma-8-3) | The frame chamber | 32 | Collective |
-| [Proposition 8.4](#paper-proposition-8-4) | Invertible rational substitution | 33 | Full |
-| [Proposition 9.1](#paper-proposition-9-1) | Intrinsic facets and topology | 34 | Partial |
-| [Lemma 9.2](#paper-lemma-9-2) | Height and mean identity | 35 | Collective |
-| [Lemma 9.3](#paper-lemma-9-3) | Radial and angular volume | 36 | Collective |
-| [Proposition 9.4](#paper-proposition-9-4) | The polar slice | 37 | Collective |
-| [Proposition 9.5](#paper-proposition-9-5) | Realization from diagrams | 38 | Partial |
-| [Lemma 9.6](#paper-lemma-9-6) | Rank of the Reeb closure | 40 | Collective |
-| [Theorem 11.1](#paper-theorem-11-1) | Comparisons on fixed manifolds | 41 | Partial |
-| [Lemma 12.1](#paper-lemma-12-1) | Exceptional slopes | 43 | Full |
-| [Corollary 12.2](#paper-corollary-12-2) | Shrinking extremal volumes | 45 | Full |
-| [Proposition 13.1](#paper-proposition-13-1) | Barycentric parameters | 46 | Collective |
-| [Theorem 13.2](#paper-theorem-13-2) | Fiber and global maxima | 47 | Collective |
-| [Corollary 13.3](#paper-corollary-13-3) | Toric scaling | 48 | Full |
-| [Lemma A.1](#paper-lemma-a-1) | Two tests for a power basis | 52 | Conventional |
-| [Lemma C.1](#paper-lemma-c-1) | Data image and alternating kernel | 60 | Collective |
-| [Theorem C.2](#paper-theorem-c-2) | Quadrilateral likelihood | 61 | Collective |
-| [Theorem C.3](#paper-theorem-c-3) | Comparison of exponent families | 62 | Full |
-| [Lemma D.1](#paper-lemma-d-1) | The negative subspace | 67 | Full |
+| [Theorem A](#paper-theorem-a) | Sharp polar degrees | 5 | Collective |
+| [Theorem B](#paper-theorem-b) | Length and equality | 7 | Collective |
+| [Theorem C](#paper-theorem-c) | Sharp degrees and Reeb rank | 6 | Collective |
+| [Theorem D](#paper-theorem-d) | Characters on extremal links | 8 | Collective |
+| [Proposition 3.1](#paper-proposition-3-1) | Strict chambers and reconstruction | 12 | Collective |
+| [Lemma 3.2](#paper-lemma-3-2) | Interior minimizer and stationarity | 13 | Collective |
+| [Lemma 3.3](#paper-lemma-3-3) | Homogeneous numerator and apex | 14 | Collective |
+| [Proposition 3.4](#paper-proposition-3-4) | Rational-line restriction | 15 | Full |
+| [Theorem 4.1](#paper-theorem-4-1) | Length for every presentation | 16 | Collective |
+| [Lemma 4.2](#paper-lemma-4-2) | Local ideals at crossings | 17 | Partial |
+| [Lemma 4.3](#paper-lemma-4-3) | Common factors of the derivatives | 18 | Collective |
+| [Lemma 4.4](#paper-lemma-4-4) | Kernel of restriction to crossing jets | 19 | Collective |
+| [Proposition 5.1](#paper-proposition-5-1) | Image of minimum evaluation | 21 | Collective |
+| [Proposition 5.2](#paper-proposition-5-2) | Equivalent tests for equality | 22 | Full |
+| [Proposition 5.3](#paper-proposition-5-3) | Defects in scalar degree | 22 | Collective |
+| [Proposition 5.5](#paper-proposition-5-5) | Finite rational certificate | 24 | Partial |
+| [Theorem 6.1](#paper-theorem-6-1) | The area generates the generic critical field | 25 | Collective |
+| [Lemma 6.2](#paper-lemma-6-2) | Generic boundary conditions | 25 | Full |
+| [Proposition 6.3](#paper-proposition-6-3) | Generic valid length | 26 | Collective |
+| [Lemma 7.1](#paper-lemma-7-1) | Specialization on a progression | 30 | Partial |
+| [Proposition 7.2](#paper-proposition-7-2) | Density and scalar attainment | 32 | Collective |
+| [Theorem 8.1](#paper-theorem-8-1) | Full degree with a prescribed corner and height | 32 | Collective |
+| [Lemma 8.2](#paper-lemma-8-2) | Bending an integral chain | 33 | Collective |
+| [Lemma 8.3](#paper-lemma-8-3) | The frame chamber | 34 | Collective |
+| [Proposition 8.4](#paper-proposition-8-4) | Invertible rational substitution | 35 | Full |
+| [Proposition 9.1](#paper-proposition-9-1) | Intrinsic facets and topology | 36 | Partial |
+| [Lemma 9.2](#paper-lemma-9-2) | Height and mean identity | 37 | Collective |
+| [Lemma 9.3](#paper-lemma-9-3) | Radial and angular volume | 38 | Collective |
+| [Proposition 9.4](#paper-proposition-9-4) | The polar slice | 39 | Collective |
+| [Proposition 9.5](#paper-proposition-9-5) | Realization from diagrams | 40 | Partial |
+| [Lemma 9.6](#paper-lemma-9-6) | Rank of the Reeb closure | 42 | Collective |
+| [Theorem 11.1](#paper-theorem-11-1) | Comparisons on fixed manifolds | 43 | Partial |
+| [Lemma 12.1](#paper-lemma-12-1) | Exceptional slopes | 45 | Full |
+| [Corollary 12.2](#paper-corollary-12-2) | Shrinking extremal volumes | 47 | Full |
+| [Proposition 13.1](#paper-proposition-13-1) | Barycentric parameters | 48 | Collective |
+| [Theorem 13.2](#paper-theorem-13-2) | Fiber and global maxima | 49 | Collective |
+| [Corollary 13.3](#paper-corollary-13-3) | Toric scaling | 50 | Full |
+| [Lemma A.1](#paper-lemma-a-1) | Two tests for a power basis | 55 | Conventional |
+| [Lemma C.1](#paper-lemma-c-1) | Data image and alternating kernel | 63 | Collective |
+| [Theorem C.2](#paper-theorem-c-2) | Quadrilateral likelihood | 65 | Collective |
+| [Theorem C.3](#paper-theorem-c-3) | Comparison of exponent families | 66 | Full |
+| [Lemma D.1](#paper-lemma-d-1) | The negative subspace | 71 | Full |
 
 ## Build choices
 
@@ -67,7 +67,7 @@ For six entries, the standard thirteen targets together miss a module needed for
 
 ### Theorem A · Sharp polar degrees
 
-**Collective** · p. 4 · `thm:A`
+**Collective** · p. 5 · `thm:A`
 
 Let P be a rational convex polygon with interior and n ≥ 3 extreme vertices. Its minimum polar area is positive and its unique minimizer is the Santaló point. The minimum generates a subfield of the joint coordinate field of that point. The point field degree over ℚ is at most the length of the localized critical algebra, which is at most B(n) = 2n² − 11n + 16.
 
@@ -81,7 +81,7 @@ Let P be a rational convex polygon with interior and n ≥ 3 extreme vertices. I
 
 ### Theorem B · Length and equality
 
-**Collective** · p. 5 · `thm:B`
+**Collective** · p. 7 · `thm:B`
 
 Fix the cyclic order, rational interior origin and presentation of §1.3. The entire localized critical algebra has length at most B(n), counting multiplicities. Evaluation at the translated minimizer has image the point field and sends the distinguished value to the minimum.
 
@@ -97,7 +97,7 @@ For the certificate alone, build `Equality.Certificate` and [inspect its type an
 
 ### Theorem C · Sharp degrees and Reeb rank
 
-**Collective** · p. 5 · `thm:C`
+**Collective** · p. 6 · `thm:C`
 
 Consider the compact simply connected toric Sasaki–Einstein five-manifolds of §1.2 with Ric = 4g, an effective structure-preserving three-torus containing the Reeb flow and second Betti number k ≥ 0. The field generated by v = Vol/π³ lies in the Reeb coordinate field, which is independent of the integral torus basis. The maximum degrees over ℚ are both D(k) = 2k² + k + 1 and occur together. A maximum of the degree of v forces equality of the two fields.
 
@@ -115,7 +115,7 @@ The formal upper bound uses a facet inequality. The printed proof uses the exact
 
 ### Theorem D · Characters on extremal links
 
-**Collective** · p. 6 · `thm:D`
+**Collective** · p. 8 · `thm:D`
 
 On every cone in Theorem C, a regular character with nonzero exponent has positive weight in the Reeb field. Regular exponents include the boundary. Some weight generates this field on each cone. The maximum weight degree over all such pairs for fixed k is D(k). At rank three the weight map is injective on the entire character lattice.
 
@@ -135,7 +135,7 @@ On every cone in Theorem C, a regular character with nonzero exponent has positi
 
 ### Proposition 3.1 · Strict chambers and reconstruction
 
-**Collective** · p. 11 · `prop:strict-chamber`
+**Collective** · p. 12 · `prop:strict-chamber`
 
 Read the two directions separately. The active supports, signs and slack at a common vertex give strict turns. Realization reconstructs the polygon, with rational vertices for rational parameters.
 
@@ -147,7 +147,7 @@ Read the two directions separately. The active supports, signs and slack at a co
 
 ### Lemma 3.2 · Interior minimizer and stationarity
 
-**Collective** · p. 12 · `lem:polar-minimum`
+**Collective** · p. 13 · `lem:polar-minimum`
 
 The directional second derivative is a positive sum, giving strict convexity on segments. Boundary divergence and the stationary equations apply in the chart translated by the chosen origin.
 
@@ -159,7 +159,7 @@ The directional second derivative is a positive sum, giving strict convexity on 
 
 ### Lemma 3.3 · Homogeneous numerator and apex
 
-**Collective** · p. 12 · `lem:apex`
+**Collective** · p. 14 · `lem:apex`
 
 Combine homogeneity, independence of the auxiliary apex and restriction to a support. The line coefficient includes the factor one half.
 
@@ -171,7 +171,7 @@ Combine homogeneity, independence of the auxiliary apex and restriction to a sup
 
 ### Proposition 3.4 · Rational-line restriction
 
-**Full** · p. 14 · `prop:line`
+**Full** · p. 15 · `prop:line`
 
 The finite rational hull may have redundant generators. Use the actual interior minimum, at least four extreme points and dependence with 1. The other three declarations cover parameter recovery, nonvanishing and degree cancellation.
 
@@ -187,7 +187,7 @@ The finite rational hull may have redundant generators. Use the actual interior 
 
 ### Theorem 4.1 · Length for every presentation
 
-**Collective** · p. 14 · `thm:uniform-length`
+**Collective** · p. 16 · `thm:uniform-length`
 
 The full localization has the universal upper bound. Nonzero unital evaluation at the real minimum gives the lower bound, even when critical values coincide.
 
@@ -199,7 +199,7 @@ The full localization has the universal upper bound. Nonzero unital evaluation a
 
 ### Lemma 4.2 · Local ideals at crossings
 
-**Partial** · p. 15 · `lem:crossing-ideal`
+**Partial** · p. 17 · `lem:crossing-ideal`
 
 The two ideal certificates and leading terms are formal. The packaged length lemma assumes General, which excludes unrelated parallel pairs. The printed extension to any finite crossing uses dehomogenization and inversion of local units.
 
@@ -211,7 +211,7 @@ The two ideal certificates and leading terms are formal. The packaged length lem
 
 ### Lemma 4.3 · Common factors of the derivatives
 
-**Collective** · p. 16 · `lem:gradient-gcd`
+**Collective** · p. 18 · `lem:gradient-gcd`
 
 The numerator order bound and the reduced pair control the factor at infinity. The inequality in the abstract reduced data alone would be insufficient.
 
@@ -223,7 +223,7 @@ The numerator order bound and the reduced pair control the factor at infinity. T
 
 ### Lemma 4.4 · Kernel of restriction to crossing jets
 
-**Collective** · p. 17 · `lem:residual-kernel`
+**Collective** · p. 19 · `lem:residual-kernel`
 
 The loss estimate supplies a surjection and a kernel budget. Squared denominator multiples and crossing classes account for the residual contribution.
 
@@ -239,7 +239,7 @@ The loss estimate supplies a surjection and a kernel budget. Squared denominator
 
 ### Proposition 5.1 · Image of minimum evaluation
 
-**Collective** · p. 19 · `prop:point-image`
+**Collective** · p. 21 · `prop:point-image`
 
 The restricted value image is the scalar field. Evaluation on the entire algebra recovers both coordinates, with rational translation preserving the joint field.
 
@@ -251,7 +251,7 @@ The restricted value image is the scalar field. Evaluation on the entire algebra
 
 ### Proposition 5.2 · Equivalent tests for equality
 
-**Full** · p. 20 · `prop:equality-test`
+**Full** · p. 22 · `prop:equality-test`
 
 Both equivalences apply to the same multiplication polynomial for every admissible presentation. Length, field structure and generation all matter.
 
@@ -263,7 +263,7 @@ Both equivalences apply to the same multiplication polynomial for every admissib
 
 ### Proposition 5.3 · Defects in scalar degree
 
-**Collective** · p. 21 · `prop:degree-loss`
+**Collective** · p. 22 · `prop:degree-loss`
 
 Separate the kernel on the value subalgebra from that of the full evaluation. The two dimension identities give the printed decompositions.
 
@@ -271,13 +271,13 @@ Separate the kernel on the value subalgebra from that of the full evaluation. Th
 
 [Selected build](reproducibility.md#selected) · `lake build +Point.Maximum:olean`
 
-**Example 5.4** · p. 21 · `ex:square-length`. The square and the reduced length-four fiber with repeated value −19 are conventional calculations. The formal [quadrilateral witness](../formalization/RoundTwo/Quadrilateral.lean) proves attainment in a different example. It does not certify this collision.
+**Example 5.4** · p. 23 · `ex:square-length`. The square and the reduced length-four fiber with repeated value −19 are conventional calculations. The formal [quadrilateral witness](../formalization/RoundTwo/Quadrilateral.lean) proves attainment in a different example. It does not certify this collision.
 
 <a name="paper-proposition-5-5"></a>
 
 ### Proposition 5.5 · Finite rational certificate
 
-**Partial** · p. 22 · `prop:certificate`
+**Partial** · p. 24 · `prop:certificate`
 
 Vanishing, inversion, scalar images, basis images and multiplication data certify the saturated quotient. Lean starts from CData. Effective preprocessing of a raw rational generating set, termination of enumeration and the final effective decision are conventional.
 
@@ -293,7 +293,7 @@ Vanishing, inversion, scalar images, basis images and multiplication data certif
 
 ### Theorem 6.1 · The area generates the generic critical field
 
-**Collective** · p. 23 · `thm:generic-field`
+**Collective** · p. 25 · `thm:generic-field`
 
 The incidence chart gives the integral generic fiber after localization. Dominance, generic finiteness, separation and the scalar field calculation identify a primitive value on an open set. Attainment at a rational polygon needs the later specialization argument.
 
@@ -305,7 +305,7 @@ The incidence chart gives the integral generic fiber after localization. Dominan
 
 ### Lemma 6.2 · Generic boundary conditions
 
-**Full** · p. 23 · `lem:boundary`
+**Full** · p. 25 · `lem:boundary`
 
 The bundled boundary conclusion contains the tests at infinity, singular points and poles. Attribution to the literature is a separate matter.
 
@@ -317,7 +317,7 @@ The bundled boundary conclusion contains the tests at infinity, singular points 
 
 ### Proposition 6.3 · Generic valid length
 
-**Collective** · p. 24 · `prop:generic-length`
+**Collective** · p. 26 · `prop:generic-length`
 
 The total quotient, contribution of the nodes and localized dimension give the count. The alternative logarithmic Chern number calculation by adjunction is conventional and uses the cited external theorem.
 
@@ -333,7 +333,7 @@ The total quotient, contribution of the nodes and localized dimension give the c
 
 ### Lemma 7.1 · Specialization on a progression
 
-**Partial** · p. 28 · `lem:progression`
+**Partial** · p. 30 · `lem:progression`
 
 The indexed primitive polynomial version and the application are formal, using LeanPOLY. The paper gives a broader fraction-field reduction with exclusions and invokes Serre for progression avoidance.
 
@@ -345,7 +345,7 @@ The indexed primitive polynomial version and the application are formal, using L
 
 ### Proposition 7.2 · Density and scalar attainment
 
-**Collective** · p. 30 · `prop:density`
+**Collective** · p. 32 · `prop:density`
 
 Combine density in the chamber with rational realization and scaling to a lattice polygon. The simultaneous point theorem supplies the joint field conclusion.
 
@@ -361,7 +361,7 @@ Combine density in the chamber with rational realization and scaling to a lattic
 
 ### Theorem 8.1 · Full degree with a prescribed corner and height
 
-**Collective** · p. 30 · `thm:tall`
+**Collective** · p. 32 · `thm:tall`
 
 Round the real threshold upward to a natural number. Retain the horizontal order from the same chamber witness when identifying the minimizing point. Positive horizontal differences preserve the requested strict bound.
 
@@ -373,7 +373,7 @@ Round the real threshold upward to a natural number. Retain the horizontal order
 
 ### Lemma 8.2 · Bending an integral chain
 
-**Collective** · p. 31 · `lem:bend`
+**Collective** · p. 33 · `lem:bend`
 
 Complete unused frame residues, then project the constructed parameters to the chain. The strict, increasing and height conditions survive. Congruences concern the specified chain edges.
 
@@ -385,7 +385,7 @@ Complete unused frame residues, then project the constructed parameters to the c
 
 ### Lemma 8.3 · The frame chamber
 
-**Collective** · p. 32 · `lem:frame-chamber`
+**Collective** · p. 34 · `lem:frame-chamber`
 
 Read off the ordered chain, positive frame determinant, nonvanishing and transformed fan from the same chamber construction.
 
@@ -397,7 +397,7 @@ Read off the ordered chain, positive frame determinant, nonvanishing and transfo
 
 ### Proposition 8.4 · Invertible rational substitution
 
-**Full** · p. 33 · `prop:frame`
+**Full** · p. 35 · `prop:frame`
 
 The substitution equivalence includes both inverse identities after inverting the required denominators.
 
@@ -413,7 +413,7 @@ The substitution equivalence includes both inverse identities after inverting th
 
 ### Proposition 9.1 · Intrinsic facets and topology
 
-**Partial** · p. 34 · `prop:contact-facets`
+**Partial** · p. 36 · `prop:contact-facets`
 
 The intrinsic cone and strata are formal. The topology theorem gives at most k + 3 facets. The full lattice generation and integral second homology calculation yielding equality use the external topology cited in the paper.
 
@@ -425,7 +425,7 @@ The intrinsic cone and strata are formal. The topology theorem gives at most k +
 
 ### Lemma 9.2 · Height and mean identity
 
-**Collective** · p. 35 · `lem:height-mean`
+**Collective** · p. 37 · `lem:height-mean`
 
 Use constant divergence and the integrated mean relation, with the factor two in the unit-level moment pairing.
 
@@ -437,7 +437,7 @@ Use constant divergence and the integrated mean relation, with the factor two in
 
 ### Lemma 9.3 · Radial and angular volume
 
-**Collective** · p. 36 · `lem:cap`
+**Collective** · p. 38 · `lem:cap`
 
 Radial integration and the pushforward supply the angular measure. The cap identity and the balanced condition give the normalized minimum.
 
@@ -449,7 +449,7 @@ Radial integration and the pushforward supply the angular measure. The cap ident
 
 ### Proposition 9.4 · The polar slice
 
-**Collective** · p. 37 · `prop:toric-polar`
+**Collective** · p. 39 · `prop:toric-polar`
 
 Reconstruct the rational slice and its minimizing point. The general factor 2/(27 ∣det A∣) reduces to 2/27 for a unimodular frame.
 
@@ -461,7 +461,7 @@ Reconstruct the rational slice and its minimizing point. The general factor 2/(2
 
 ### Proposition 9.5 · Realization from diagrams
 
-**Partial** · p. 38 · `prop:toric-realization`
+**Partial** · p. 40 · `prop:toric-realization`
 
 The constructed family has actual metrics, simple connectivity, rational Betti number and measured volume. The printed assertion for every admissible diagram uses external existence and deformation results. Integral topology and the integral first Chern class also use conventional arguments.
 
@@ -473,7 +473,7 @@ The constructed family has actual metrics, simple connectivity, rational Betti n
 
 ### Lemma 9.6 · Rank of the Reeb closure
 
-**Collective** · p. 40 · `lem:reeb-rank`
+**Collective** · p. 42 · `lem:reeb-rank`
 
 The [orbit construction](../formalization/Strengthening/RankOrbit.lean) identifies actual flow closures on the free stratum. Use I2_orbit and I2_frame to pass from the given action to the rational span in every height frame. The general rank statement below takes an injective continuous orbit map as input.
 
@@ -491,7 +491,7 @@ The [orbit construction](../formalization/Strengthening/RankOrbit.lean) identifi
 
 ### Theorem 11.1 · Comparisons on fixed manifolds
 
-**Partial** · p. 41 · `thm:comparisons`
+**Partial** · p. 43 · `thm:comparisons`
 
 Read `Occurs 5 3 11` in order as five vertices, closure rank three and normalized volume degree eleven. Here the second Betti number is two. The link conditions used here include path connectivity. Simple connectivity of these examples requires the lattice and homotopy argument of §9 (Proposition 9.5). The smooth connected-sum identification in §11 uses the cited classification. Additional field comparisons in these examples use the printed arithmetic.
 
@@ -503,7 +503,7 @@ Read `Occurs 5 3 11` in order as five vertices, closure rank three and normalize
 
 ### Lemma 12.1 · Exceptional slopes
 
-**Full** · p. 43 · `lem:slopes`
+**Full** · p. 45 · `lem:slopes`
 
 The bound d − 1 holds for natural slopes and hence for positive integer slopes.
 
@@ -515,7 +515,7 @@ The bound d − 1 holds for natural slopes and hence for positive integer slopes
 
 ### Corollary 12.2 · Shrinking extremal volumes
 
-**Full** · p. 45 · `cor:shrinking`
+**Full** · p. 47 · `cor:shrinking`
 
 Expand member and properties in SmallLink. Each record contains the data of a realized Competitor and the set of generating atoms. Lean starts at zero, so the count at index j is j+1. Half-decay, convergence and divergence of the counts are simultaneous.
 
@@ -531,7 +531,7 @@ Expand member and properties in SmallLink. Each record contains the data of a re
 
 ### Proposition 13.1 · Barycentric parameters
 
-**Collective** · p. 46 · `prop:cubic-cells`
+**Collective** · p. 48 · `prop:cubic-cells`
 
 Combine positivity, both moments and the cyclic shift with the two tuple-field identities. The mass is an arbitrary positive real. For the following transport paragraph see also edge_transport, row_transport and affine_fiber in [CellsTransport](../formalization/Strengthening/CellsTransport.lean).
 
@@ -543,7 +543,7 @@ Combine positivity, both moments and the cyclic shift with the two tuple-field i
 
 ### Theorem 13.2 · Fiber and global maxima
 
-**Collective** · p. 47 · `thm:cubic`
+**Collective** · p. 49 · `thm:cubic`
 
 The chain expansion and the mass-zero strict inequality give the fiber result. Global optimality includes boundary vanishing. Both global and field results take the polar minimizer and uniqueness as hypotheses. For actual hulls [GlobalPolygon](../formalization/Strengthening/GlobalPolygon.lean) supplies global_polygon and global_admissible via the interior and area dictionaries. The second retains the integral ordering. The normalized maximum generates the scalar field.
 
@@ -555,7 +555,7 @@ The chain expansion and the mass-zero strict inequality give the fiber result. G
 
 ### Corollary 13.3 · Toric scaling
 
-**Full** · p. 48 · `cor:cubic-scale`
+**Full** · p. 50 · `cor:cubic-scale`
 
 Expand ToricOptimum and ToricScale in the all-frames result. The coordinate cubic has the reciprocal determinant correction. Returning to the original normals cancels it. The two sums are 3 and 2. This statement concerns corresponding frames and realizations. The modulus terminology and its attribution are conventional.
 
@@ -571,7 +571,7 @@ Expand ToricOptimum and ToricScale in the all-frames result. The coordinate cubi
 
 ### Lemma A.1 · Two tests for a power basis
 
-**Conventional** · p. 52 · `lem:two-tests`
+**Conventional** · p. 55 · `lem:two-tests`
 
 The general determinant and modular criterion is proved in the appendix. The arithmetic scripts test specific instances. A finite computation does not supply the general lemma.
 
@@ -579,7 +579,7 @@ The general determinant and modular criterion is proved in the appendix. The ari
 
 ### Lemma C.1 · Data image and alternating kernel
 
-**Collective** · p. 60 · `lem:wach-data`
+**Collective** · p. 63 · `lem:wach-data`
 
 The image description, kernel equality and pair recurrence yield the rank and parity distinction.
 
@@ -591,7 +591,7 @@ The image description, kernel equality and pair recurrence yield the rank and pa
 
 ### Theorem C.2 · Quadrilateral likelihood
 
-**Collective** · p. 61 · `thm:wach-likelihood`
+**Collective** · p. 65 · `thm:wach-likelihood`
 
 The image and tangent test plus simplicity of the scalar roots give the likelihood count. The classification includes parallel cases.
 
@@ -603,7 +603,7 @@ The image and tangent test plus simplicity of the scalar roots give the likeliho
 
 ### Theorem C.3 · Comparison of exponent families
 
-**Full** · p. 62 · `thm:wach-counts`
+**Full** · p. 66 · `thm:wach-counts`
 
 The table treats the polar, free and data systems separately on the same polygon. The two parameterized systems have separate open tests. Local lengths are measured at excluded crossings. The last column counts distinct points on the valid open.
 
@@ -615,7 +615,7 @@ The table treats the polar, free and data systems separately on the same polygon
 
 ### Lemma D.1 · The negative subspace
 
-**Full** · p. 67 · `lem:chain-index`
+**Full** · p. 71 · `lem:chain-index`
 
 Restrict the ambient linear functional in the first conjunct to closed chains. The proof includes the nondeletable quadrilateral.
 
