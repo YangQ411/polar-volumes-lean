@@ -53,7 +53,7 @@ The four principal theorems have **collective** coverage. Each uses several form
 | [Lemma C.1](#paper-lemma-c-1) | Data image and alternating kernel | 60 | Collective |
 | [Theorem C.2](#paper-theorem-c-2) | Quadrilateral likelihood | 61 | Collective |
 | [Theorem C.3](#paper-theorem-c-3) | Comparison of exponent families | 62 | Full |
-| [Lemma D.1](#paper-lemma-d-1) | The negative subspace | 66 | Full |
+| [Lemma D.1](#paper-lemma-d-1) | The negative subspace | 67 | Full |
 
 ## Build choices
 
@@ -615,7 +615,7 @@ The table treats the polar, free and data systems separately on the same polygon
 
 ### Lemma D.1 · The negative subspace
 
-**Full** · p. 66 · `lem:chain-index`
+**Full** · p. 67 · `lem:chain-index`
 
 Restrict the ambient linear functional in the first conjunct to closed chains. The proof includes the nondeletable quadrilateral.
 

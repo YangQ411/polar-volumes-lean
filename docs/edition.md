@@ -4,9 +4,9 @@
 
 ## Which paper does this code accompany?
 
-Yang Qu, *Sharp algebraic degrees of minimum polar areas and toric Sasaki–Einstein volumes*, manuscript, 69 pages. Page references, theorem numbers and LaTeX labels in this repository refer to that edition.
+Yang Qu, *Sharp algebraic degrees of minimum polar areas and toric Sasaki–Einstein volumes*, manuscript, 70 pages. Page references, theorem numbers and LaTeX labels in this repository refer to that edition.
 
-**Polar Volumes Lean** contains the formal proofs and arithmetic programs. Reference [36] in the manuscript cites [version 1.0.0 on Zenodo](https://doi.org/10.5281/zenodo.25730492). The [statement guide](theorem-correspondence.md) gives the pages in the edition above. Use statement numbers and LaTeX labels to compare editions.
+**Polar Volumes Lean** contains the formal proofs and arithmetic programs. Reference [40] in the manuscript cites [version 1.0.0 on Zenodo](https://doi.org/10.5281/zenodo.25730492). The [statement guide](theorem-correspondence.md) gives the pages in the edition above. Use statement numbers and LaTeX labels to compare editions.
 
 **Polar Volumes Companion, version 1.0** identifies the earlier combined paper and code. The version `SharpDegrees 0.1.0` in the Lake configuration identifies the Lean library. Neither number denotes a release of Polar Volumes Lean.
 
