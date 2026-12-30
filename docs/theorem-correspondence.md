@@ -2,7 +2,7 @@
 
 [Proof directory](../README.md#proof-directory) · [Coverage](formalization-scope.md) · [Proof architecture](proof-architecture.md) · [Declaration index](declarations.md) · [Verification](reproducibility.md)
 
-Find a printed number, subject or LaTeX label in the [paper](edition.md). Open a statement for the assumptions and the correspondence, then a qualified name for a source line. To find the same line in an editor, search for the last part of the name within the indicated file.
+Find a printed number, subject or LaTeX label in the [paper](https://arxiv.org/abs/2612.46570). Open a statement for the assumptions and the correspondence, then a qualified name for a source line. To find the same line in an editor, search for the last part of the name within the indicated file.
 
 ## Find a statement
 

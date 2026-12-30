@@ -8,7 +8,7 @@ commit: "7c28edd00282c941fedcebc98cd35e81709c929d"
 repository-code: "https://github.com/YangQ411/polar-volumes-lean"
 message: >-
   Please use this citation for version 1.0.0 of Polar Volumes Lean.
-  Cite the related manuscript separately for the mathematical results.
+  Cite arXiv:2612.46570 separately for the mathematical results.
 authors:
   - family-names: Qu
     given-names: Yang
@@ -28,10 +28,13 @@ keywords:
   - Sasaki–Einstein manifolds
   - algebraic degree
 references:
-  - type: unpublished
+  - type: article
+    status: preprint
     authors:
       - family-names: Qu
         given-names: Yang
     title: Sharp algebraic degrees of minimum polar areas and toric Sasaki–Einstein volumes
     year: 2026
-    notes: Unpublished manuscript.
+    doi: "10.48550/arXiv.2612.46570"
+    url: "https://arxiv.org/abs/2612.46570"
+    notes: "arXiv:2612.46570 [hep-th]"

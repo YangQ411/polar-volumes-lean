@@ -1,6 +1,6 @@
 # What Lean proves
 
-The [correspondence](theorem-correspondence.md) uses one unit per numbered principal theorem, theorem, proposition, corollary or lemma in the [article](edition.md). This gives **42 statements**, including A–D and the appendices. Count the strongest status justified for the whole statement once. An alternative proof does not lower that status. A proof covering only a special case gives partial coverage.
+The [correspondence](theorem-correspondence.md) uses one unit per numbered principal theorem, theorem, proposition, corollary or lemma in the [article](https://arxiv.org/abs/2612.46570). This gives **42 statements**, including A–D and the appendices. Count the strongest status justified for the whole statement once. An alternative proof does not lower that status. A proof covering only a special case gives partial coverage.
 
 | Status | Count | Meaning |
 | --- | ---: | --- |

@@ -24,7 +24,7 @@ git rev-parse HEAD:formalization
 git status --short
 ```
 
-The paper cites [version 1.0.0](https://doi.org/10.5281/zenodo.25730492), tagged [v1.0.0](https://github.com/YangQ411/polar-volumes-lean/releases/tag/v1.0.0) at commit `7c28edd00282c941fedcebc98cd35e81709c929d`. The archived ZIP has MD5 `c2154f07dd545a494ced623dd9c1e820`.
+The [paper](https://arxiv.org/abs/2612.46570) cites [version 1.0.0](https://doi.org/10.5281/zenodo.25730492), tagged [v1.0.0](https://github.com/YangQ411/polar-volumes-lean/releases/tag/v1.0.0) at commit `7c28edd00282c941fedcebc98cd35e81709c929d`. The archived ZIP has MD5 `c2154f07dd545a494ced623dd9c1e820`.
 
 The independent reproduction used commit `88bed9cd1bfdd5364fe256f301b62fe051964de4` and formalization tree `ced9a13661f14943cf1be1f117958dc6319ebfdf`. An editorial update can change the commit without changing that tree. In a fresh checkout the last command should print nothing. A source archive without Git metadata needs a separately established identity.
 

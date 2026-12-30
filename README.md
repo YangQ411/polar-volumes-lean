@@ -1,6 +1,7 @@
 # Polar Volumes Lean
 
 [![DOI 10.5281/zenodo.25730491](https://zenodo.org/badge/DOI/10.5281/zenodo.25730491.svg)](https://doi.org/10.5281/zenodo.25730491)
+[![arXiv:2612.46570](https://img.shields.io/badge/arXiv-2612.46570-b31b1b.svg)](https://arxiv.org/abs/2612.46570)
 
 Lean 4 proofs and exact arithmetic for minimum polar areas and toric Sasaki–Einstein volumes.
 
@@ -12,7 +13,7 @@ Move the origin inside a convex polygon. Its polar consists of the vectors whose
 
 For rational polygons, the arithmetic of this minimum also governs normalized volumes of toric Sasaki–Einstein five-manifolds. Even at Reeb rank three, the normalized volume degree is unbounded as the second Betti number varies. The [two pentagons](#two-pentagons-and-the-msy-prediction) give different degrees even on the same smooth manifold.
 
-This repository accompanies Yang Qu’s [paper](docs/edition.md) with a [theorem-by-theorem guide](docs/theorem-correspondence.md) to the Lean proofs and exact examples.
+This repository accompanies Yang Qu’s [paper on arXiv](https://arxiv.org/abs/2612.46570) with a [theorem-by-theorem guide](docs/theorem-correspondence.md) to the Lean proofs and exact examples.
 
 ## Main results
 
@@ -136,7 +137,9 @@ The formal upper bound uses a facet inequality. The exact count $k+3$ and genera
 
 ## Citation
 
-For the mathematics, cite Yang Qu’s *Sharp algebraic degrees of minimum polar areas and toric Sasaki–Einstein volumes*. See the [paper and BibTeX entries](docs/edition.md).
+For the mathematics, cite the paper.
+
+Yang Qu. *Sharp algebraic degrees of minimum polar areas and toric Sasaki–Einstein volumes*. [arXiv:2612.46570](https://arxiv.org/abs/2612.46570) [hep-th] (2026). [BibTeX entries](docs/edition.md#how-to-cite-the-work)
 
 For the formalization and computations, cite the software version you used.
 

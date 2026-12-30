@@ -4,9 +4,11 @@
 
 ## Which paper does this code accompany?
 
-Yang Qu, *Sharp algebraic degrees of minimum polar areas and toric Sasaki–Einstein volumes*, manuscript, 74 pages. Page references, theorem numbers and LaTeX labels in this repository refer to that edition.
+Yang Qu. *Sharp algebraic degrees of minimum polar areas and toric Sasaki–Einstein volumes*. [arXiv:2612.46570](https://arxiv.org/abs/2612.46570) [hep-th] (2026). DOI `10.48550/arXiv.2612.46570`.
 
-**Polar Volumes Lean** contains the formal proofs and arithmetic programs. Reference [40] in the manuscript cites [version 1.0.0 on Zenodo](https://doi.org/10.5281/zenodo.25730492). The [statement guide](theorem-correspondence.md) gives the pages in the edition above. Use statement numbers and LaTeX labels to compare editions.
+Page references, theorem numbers and LaTeX labels in this repository refer to the 74-page first version (arXiv:2612.46570v1).
+
+**Polar Volumes Lean** contains the formal proofs and arithmetic programs. Reference [40] in the paper cites [version 1.0.0 on Zenodo](https://doi.org/10.5281/zenodo.25730492). The [statement guide](theorem-correspondence.md) gives the pages in the edition above. Use statement numbers and LaTeX labels to compare editions.
 
 **Polar Volumes Companion, version 1.0** identifies the earlier combined paper and code. The version `SharpDegrees 0.1.0` in the Lake configuration identifies the Lean library. Neither number denotes a release of Polar Volumes Lean.
 
@@ -14,14 +16,18 @@ The [reproduction guide](reproducibility.md) gives the commands for the two prog
 
 ## How to cite the work
 
-Cite the paper for mathematical results. For a calculation or formal proof inspection, cite the software separately and record the exact revision from `git rev-parse HEAD`. If reporting a comparison, also give the printed statement number and qualified Lean name. The [citation metadata](../CITATION.cff) identifies the software and records the manuscript as a related work.
+Cite the paper for mathematical results. For a calculation or formal proof inspection, cite the software separately and record the exact revision from `git rev-parse HEAD`. If reporting a comparison, also give the printed statement number and qualified Lean name. The [citation metadata](../CITATION.cff) identifies the software and records the arXiv preprint as a related work.
 
 ```bibtex
-@unpublished{QuPolarDegrees,
+@misc{QuPolarDegrees,
   author = {Qu, Yang},
   title  = {Sharp algebraic degrees of minimum polar areas and toric {Sasaki--Einstein} volumes},
   year   = {2026},
-  note   = {Unpublished manuscript}
+  eprint = {2612.46570},
+  archivePrefix = {arXiv},
+  primaryClass = {hep-th},
+  doi    = {10.48550/arXiv.2612.46570},
+  url    = {https://arxiv.org/abs/2612.46570}
 }
 
 @misc{QuPolarVolumesLean,

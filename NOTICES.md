@@ -12,4 +12,4 @@ The [license beside the arithmetic programs](manuscript/scripts/LICENSE) applies
 
 The [Lake manifest](formalization/lake-manifest.json) identifies separately retrieved dependencies, including Mathlib, TauCeti and LeanPOLY. Their respective licenses apply. No downloaded packages or precompiled caches form part of this distribution.
 
-The [manuscript](docs/edition.md) is a separate work. Its text and figures are outside the scope of the software licenses.
+The [paper](https://arxiv.org/abs/2612.46570) is a separate work. Its text and figures are outside the scope of the software licenses.
